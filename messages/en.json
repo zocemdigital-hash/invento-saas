@@ -1,0 +1,2070 @@
+{
+  "common": {
+    "appName": "Invento",
+    "appTagline": "Smart Inventory Management",
+    "getStarted": "Get Started",
+    "login": "Sign In",
+    "signUp": "Sign Up",
+    "cancel": "Cancel",
+    "save": "Save",
+    "confirm": "Confirm",
+    "confirmCompleteTitle": "Complete this document?",
+    "confirmCompleteDescription": "Inventory levels will be updated. This action cannot be undone.",
+    "confirmDeleteTitle": "Delete this document?",
+    "confirmDeleteDescription": "This action is permanent and cannot be reversed.",
+    "confirmCancelTitle": "Cancel this document?",
+    "confirmCancelDescription": "The document will be marked as cancelled.",
+    "confirmSendTitle": "Send this document?",
+    "confirmSendDescription": "The document will be marked as sent and can no longer be edited.",
+    "confirmReceiveTitle": "Confirm receipt?",
+    "confirmReceiveDescription": "Stock levels will be updated. This action cannot be undone.",
+    "toggleTheme": "Toggle theme",
+    "loading": "Loading..."
+  },
+  "nav": {
+    "inventory": "Inventory",
+    "goodsIssue": "Goods Issue",
+    "stockTransfers": "Stock Transfers",
+    "stockAdjustments": "Stock Adjustments",
+    "stockCount": "Stock Count",
+    "comingSoon": "Coming soon",
+    "inventoryLedger": "Inventory Ledger"
+  },
+  "landing": {
+    "nav": {
+      "features": "Features",
+      "about": "About"
+    },
+    "hero": {
+      "badge": "Smart Inventory Management",
+      "title": "Complete Inventory Control",
+      "description": "A modern platform for restaurants, hotels, retail, warehouses, and more. Track inventory, stock movements, suppliers, and reports — all in one place.",
+      "primaryCta": "Start Free",
+      "secondaryCta": "Sign In"
+    },
+    "features": {
+      "title": "Everything you need for efficient inventory management",
+      "description": "Tools designed for fast and precise inventory control across any business type.",
+      "items": {
+        "inventory": {
+          "title": "Inventory tracking",
+          "description": "Monitor stock levels in real time with automatic low-stock alerts."
+        },
+        "movements": {
+          "title": "Stock movements",
+          "description": "Record inbound, outbound, and inter-location transfers with full history."
+        },
+        "suppliers": {
+          "title": "Suppliers",
+          "description": "Manage supplier contacts, orders, and pricing in one place."
+        },
+        "reporting": {
+          "title": "Reporting",
+          "description": "Generate detailed reports on consumption, costs, and inventory trends."
+        },
+        "multiLocation": {
+          "title": "Multi-location",
+          "description": "Manage inventory across multiple properties, restaurants, or bars from one platform."
+        },
+        "alerts": {
+          "title": "Smart alerts",
+          "description": "Receive notifications about critical stock levels before items run out."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready for better inventory control?",
+      "description": "Join businesses already using Invento.",
+      "button": "Get started today"
+    },
+    "footer": {
+      "copyright": "© {year} Invento. All rights reserved."
+    }
+  },
+  "metadata": {
+    "title": "Invento — Smart Inventory Management",
+    "description": "Modern inventory platform for restaurants, hotels, retail, warehouses, and more. Manage stock, suppliers, and reports."
+  },
+  "auth": {
+    "login": {
+      "title": "Sign In"
+    },
+    "register": {
+      "title": "Sign Up"
+    },
+    "nav": {
+      "profile": "Profile",
+      "settings": "Settings",
+      "signOut": "Sign Out",
+      "menuLabel": "User menu"
+    }
+  },
+  "onboarding": {
+    "title": "Welcome to Invento",
+    "subtitle": "How would you like to start?",
+    "loading": "Setting up…",
+    "demo": {
+      "title": "Load Demo Data",
+      "recommended": "Recommended",
+      "includes": "Includes:",
+      "features": {
+        "products": "120 products",
+        "suppliers": "15 suppliers",
+        "warehouses": "3 warehouses",
+        "history": "90 days of history",
+        "transfers": "Transfers & counts",
+        "orders": "Purchase orders"
+      },
+      "button": "Load Demo Data"
+    },
+    "empty": {
+      "title": "Start with Empty Database",
+      "description": "For production installations.",
+      "button": "Continue with Empty Database"
+    },
+    "notOwner": {
+      "title": "Setup in progress",
+      "description": "Your organization administrator needs to complete the initial setup before you can use the inventory system."
+    },
+    "errors": {
+      "demoFailed": "Failed to load demo data.",
+      "emptyFailed": "Failed to complete setup."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome to Invento",
+    "description": "Real-time overview of your inventory operations.",
+    "backToHome": "Back to home",
+    "search": {
+      "placeholder": "Search products, suppliers, receipts, SKU, barcode...",
+      "products": "Products",
+      "suppliers": "Suppliers",
+      "receipts": "Receipts",
+      "categories": "Categories",
+      "noResults": "No results found."
+    },
+    "filters": {
+      "dateRange": "Date range",
+      "today": "Today",
+      "days7": "Last 7 days",
+      "days30": "Last 30 days",
+      "days90": "Last 90 days",
+      "txChart": "Transaction chart",
+      "warehouse": "Warehouse",
+      "category": "Category",
+      "supplier": "Supplier",
+      "all": "All",
+      "reset": "Reset filters"
+    },
+    "kpis": {
+      "inventoryValue": "Inventory value",
+      "totalProducts": "Total products",
+      "activeSuppliers": "Active suppliers",
+      "totalCategories": "Categories",
+      "goodsReceivedToday": "Goods received today",
+      "goodsIssuedToday": "Goods issued today",
+      "pendingReceipts": "Pending receipts",
+      "lowStock": "Below minimum stock",
+      "outOfStock": "Out of stock",
+      "valueChange": "Receipts this month",
+      "movementsToday": "Movements today",
+      "transfersToday": "Transfers today",
+      "adjustmentsToday": "Adjustments today",
+      "openPurchaseOrders": "Open purchase orders",
+      "ordersWaitingDelivery": "Orders waiting delivery",
+      "purchaseOrdersReceivedToday": "Orders received today",
+      "purchaseValueThisMonth": "Purchase value this month"
+    },
+    "charts": {
+      "inventoryByCategory": "Inventory value by category",
+      "receivedVsIssued": "Received vs issued (30 days)",
+      "transactions": "Inventory transactions",
+      "topUsed": "Top 10 most used products",
+      "topValuable": "Top 10 most valuable products",
+      "received": "Received",
+      "issued": "Issued",
+      "in": "In",
+      "out": "Out",
+      "adjustment": "Adjustment",
+      "empty": "No data available yet."
+    },
+    "widgets": {
+      "lowStock": "Low stock products",
+      "latestReceipts": "Latest goods receipts",
+      "recentTransactions": "Recent inventory transactions",
+      "recentSuppliers": "Recent suppliers",
+      "viewAll": "View all",
+      "restock": "Restock",
+      "noLowStock": "All products are above minimum stock.",
+      "noReceipts": "No goods receipts yet.",
+      "noTransactions": "No inventory transactions yet.",
+      "noSuppliers": "No suppliers yet.",
+      "products": "products",
+      "noDelivery": "No deliveries"
+    },
+    "simplified": {
+      "movementChart": "Inventory movement (30 days)",
+      "recentActivity": "Recent activity",
+      "purchaseOrdersWaiting": "Purchase orders waiting",
+      "productsBelowMinimum": "Products below minimum",
+      "chartEmpty": "No movement data for this period.",
+      "todaysTasks": "Today's Tasks",
+      "tasksLowStock": "Low stock products",
+      "tasksPendingOrders": "Pending purchase orders",
+      "tasksOpenCounts": "Open inventory counts",
+      "tasksPendingReceipts": "Pending goods receipts",
+      "tasksNone": "No urgent tasks — you're all caught up."
+    },
+    "quickActions": {
+      "title": "Quick actions",
+      "newProduct": "New Product",
+      "goodsReceipt": "Goods Receipt",
+      "goodsIssue": "Goods Issue",
+      "bulkImport": "Bulk Import",
+      "inventoryCount": "Inventory Count",
+      "newSupplier": "New Supplier"
+    },
+    "alerts": {
+      "lowStock": "Low stock alert",
+      "outOfStock": "Out of stock",
+      "pendingReceipts": "Pending receipts",
+      "adjustments": "Adjustments"
+    },
+    "activity": {
+      "title": "Recent activity",
+      "empty": "No recent activity.",
+      "productCreated": "Product created",
+      "receiptCompleted": "Goods receipt completed",
+      "supplierAdded": "Supplier added",
+      "adjustment": "Inventory adjustment",
+      "bulkImport": "Bulk import completed",
+      "goodsIssued": "Goods issued"
+    },
+    "settings": {
+      "title": "Dashboard settings",
+      "description": "Show, hide, and reorder dashboard widgets. Layout is saved to your profile.",
+      "save": "Save layout",
+      "cancel": "Cancel",
+      "show": "Show widget",
+      "hide": "Hide widget",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "saved": "Dashboard layout saved.",
+      "error": "Failed to save layout."
+    },
+    "errors": {
+      "loadFailed": "Failed to load dashboard data.",
+      "saveFailed": "Failed to save dashboard settings.",
+      "noOrganizationTitle": "No organization assigned",
+      "noOrganizationDescription": "Your user profile is not linked to an organization."
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "description": "Manage your profile information.",
+    "placeholder": "Profile settings will be available in a future phase."
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Configure your application settings.",
+    "placeholder": "Application settings will be available in a future phase.",
+    "comingSoon": "Additional configuration options for this section will be available in a future update.",
+    "nav": {
+      "general": "General",
+      "organization": "Organization",
+      "businessProfile": "Business Profile",
+      "warehouses": "Warehouses",
+      "categories": "Categories",
+      "units": "Units",
+      "taxes": "Taxes (VAT)",
+      "currencies": "Currencies",
+      "users": "Users & Roles",
+      "notifications": "Notifications",
+      "email": "Email",
+      "appearance": "Appearance",
+      "language": "Language",
+      "backup": "Backup & Restore",
+      "demoData": "Demo Data",
+      "system": "System"
+    },
+    "sections": {
+      "general": {
+        "description": "Default locale, date format, and application preferences."
+      },
+      "organization": {
+        "description": "Organization name, address, and contact details."
+      },
+      "warehouses": {
+        "description": "Manage storage locations and default warehouse settings."
+      },
+      "categories": {
+        "description": "Product categories and classification rules."
+      },
+      "units": {
+        "description": "Units of measure for products and transactions."
+      },
+      "taxes": {
+        "description": "VAT rates and tax configuration."
+      },
+      "currencies": {
+        "description": "Default currency and exchange rate settings."
+      },
+      "users": {
+        "description": "Team members, roles, and access permissions."
+      },
+      "notifications": {
+        "description": "Alert preferences for inventory events."
+      },
+      "email": {
+        "description": "SMTP settings and email notification templates."
+      },
+      "appearance": {
+        "description": "Theme, density, and display preferences."
+      },
+      "language": {
+        "description": "Interface language and regional formatting."
+      },
+      "backup": {
+        "description": "Export, import, and scheduled backups."
+      },
+      "system": {
+        "description": "Advanced inventory and system behavior."
+      }
+    },
+    "errors": {
+      "loadFailed": "Failed to load settings.",
+      "saveFailed": "Failed to save settings."
+    },
+    "users": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "joined": "Joined",
+      "empty": "No team members found.",
+      "note": "Team members are managed through your login provider. Contact an owner to invite new users.",
+      "roles": {
+        "owner": "Owner",
+        "manager": "Manager",
+        "employee": "Employee"
+      }
+    },
+    "crud": {
+      "add": "Add",
+      "edit": "Edit",
+      "delete": "Delete",
+      "name": "Name",
+      "description": "Description",
+      "products": "Products",
+      "confirmDelete": "Are you sure you want to delete this item?",
+      "createSuccess": "Item created.",
+      "updateSuccess": "Item updated.",
+      "deleteSuccess": "Item deleted."
+    },
+    "general": {
+      "defaultLocale": "Default language",
+      "dateFormat": "Date format",
+      "timeFormat": "Time format",
+      "timezone": "Timezone",
+      "success": "General settings saved."
+    },
+    "organization": {
+      "name": "Company name",
+      "address": "Address",
+      "vatId": "VAT ID",
+      "phone": "Phone",
+      "email": "Email",
+      "success": "Organization details saved."
+    },
+    "inventory": {
+      "title": "Inventory",
+      "allowNegativeStock": "Allow negative stock",
+      "allowNegativeStockDescription": "When enabled, goods issues can reduce stock below zero.",
+      "allowNegativeStockSuccess": "Inventory setting updated.",
+      "lowStockAlerts": "Low stock alerts",
+      "lowStockAlertsDescription": "When enabled, staff are notified about products below minimum stock on the dashboard and sidebar.",
+      "lowStockAlertsSuccess": "Low stock alerts setting updated."
+    },
+    "businessProfile": {
+      "title": "Business Profile",
+      "description": "Choose your business type to customize labels and demo data.",
+      "typeTitle": "Business type",
+      "typeDescription": "Departments and terminology adapt to your selected business profile.",
+      "typeLabel": "Business type",
+      "success": "Business profile updated.",
+      "error": "Failed to update business profile."
+    },
+    "units": {
+      "abbreviation": "Abbreviation",
+      "default": "Default"
+    },
+    "taxes": {
+      "rate": "Rate (%)"
+    },
+    "currencies": {
+      "default": "Default currency",
+      "success": "Currency setting saved."
+    },
+    "notifications": {
+      "emailTitle": "Email notifications",
+      "emailDescription": "Send email alerts for low stock and inventory events.",
+      "emailSuccess": "Email notification setting updated."
+    },
+    "appearance": {
+      "theme": "Theme",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "language": {
+      "description": "Choose the interface language. Changes apply immediately across the application.",
+      "label": "Interface language",
+      "success": "Language updated."
+    },
+    "demo": {
+      "title": "Demo Data",
+      "description": "Populate or remove sample inventory data for demonstrations and onboarding.",
+      "loadTitle": "Load Demo Data",
+      "loadDescription": "Populate the application with realistic demo data including products, suppliers, transactions, and audit history.",
+      "loadButton": "Load Demo Data",
+      "clearTitle": "Clear Demo Data",
+      "clearDescription": "Delete only demo-tagged records and restore a clean installation. Your own data is preserved.",
+      "clearButton": "Clear Demo Data",
+      "resetTitle": "Reset Inventory",
+      "resetDescription": "Remove all products, transactions, purchase orders, receipts, issues, transfers, adjustments, and stock counts. Organization, users, and settings are kept.",
+      "resetButton": "Reset Inventory",
+      "exportTitle": "Export Demo Data",
+      "exportDescription": "Download a JSON summary of demo data statistics for documentation or backup.",
+      "exportButton": "Export Demo Data",
+      "importTitle": "Import Demo Data",
+      "importDescription": "Upload a previously exported demo data summary to reload demo inventory.",
+      "importButton": "Import Demo Data",
+      "importSuccess": "Demo data imported successfully.",
+      "statisticsTitle": "Demo Data Statistics",
+      "loadedAt": "Loaded at",
+      "notLoaded": "No demo data loaded yet.",
+      "exportSuccess": "Demo data summary exported.",
+      "stats": {
+        "products": "Products",
+        "suppliers": "Suppliers",
+        "warehouses": "Warehouses",
+        "transactions": "Transactions",
+        "purchaseOrders": "Purchase Orders",
+        "goodsReceipts": "Goods Receipts",
+        "goodsIssues": "Goods Issues",
+        "stockTransfers": "Transfers",
+        "stockCounts": "Inventory Counts",
+        "adjustments": "Adjustments",
+        "auditLogs": "Activity Log"
+      },
+      "dangerZone": "Danger Zone",
+      "confirmClearTitle": "Clear demo data?",
+      "confirmClearDescription": "This removes all demo-tagged products, suppliers, warehouses, transactions, and audit logs. User-created records are not affected.",
+      "confirmResetTitle": "Reset all inventory data?",
+      "confirmResetDescription": "This permanently deletes all inventory records for your organization. Organization and user accounts are kept.",
+      "confirm": "Confirm",
+      "loadSuccess": "Demo data loaded successfully.",
+      "clearSuccess": "Demo data cleared.",
+      "resetSuccess": "Inventory data reset.",
+      "alreadyLoaded": "Demo data is already loaded.",
+      "errors": {
+        "loadFailed": "Failed to load demo data.",
+        "clearFailed": "Failed to clear demo data.",
+        "resetFailed": "Failed to reset inventory data.",
+        "statusFailed": "Failed to check demo data status.",
+        "exportFailed": "Failed to export demo data.",
+        "importFailed": "Failed to import demo data."
+      }
+    }
+  },
+  "products": {
+    "title": "Products",
+    "description": "Manage your organization's products, stock levels, and pricing.",
+    "addProduct": "Add Product",
+    "bulkImport": {
+      "title": "Bulk Product Import",
+      "description": "Import hundreds of products from Excel, CSV, paste, or AI-extracted price lists.",
+      "backToProducts": "Back to products",
+      "downloadTemplate": "Download Excel template",
+      "tabs": {
+        "excel": "Excel",
+        "csv": "CSV",
+        "paste": "Copy & Paste",
+        "ai": "AI Import"
+      },
+      "uploadTitle": "Drop file here or click to browse",
+      "uploadHintExcel": "Supports .xlsx and .xls files",
+      "uploadHintCsv": "Supports .csv files",
+      "uploadHintAi": "Upload supplier price list, catalogue, invoice (PDF, image, or Excel)",
+      "pasteLabel": "Paste data from Excel",
+      "pasteHint": "Copy rows from Excel including headers and paste below. Tab-separated values are detected automatically.",
+      "pastePlaceholder": "Product Name\tSKU\tBarcode\tCategory\t...",
+      "parsePaste": "Parse data",
+      "defaultsTitle": "Default values",
+      "defaultCategory": "Default category",
+      "defaultLocation": "Default storage location",
+      "selectPlaceholder": "Select...",
+      "parsing": "Parsing file...",
+      "aiExtracting": "AI is extracting products...",
+      "previewTitle": "Import preview",
+      "previewDescription": "Review and fix errors before importing. You can edit values directly in the table.",
+      "revalidate": "Re-check validation",
+      "tabsPreview": {
+        "all": "All rows",
+        "new": "New products",
+        "existing": "Existing",
+        "update": "To update",
+        "invalid": "Invalid"
+      },
+      "counts": {
+        "new": "New",
+        "existing": "Existing",
+        "update": "To update",
+        "invalid": "Invalid"
+      },
+      "importMode": "Import mode",
+      "modes": {
+        "CREATE_ONLY": "Create only new products",
+        "UPDATE_EXISTING": "Update existing products",
+        "MERGE_DUPLICATES": "Merge duplicates",
+        "SKIP_DUPLICATES": "Skip duplicates"
+      },
+      "confirmImport": "Start import",
+      "importing": "Importing products...",
+      "progress": "Batch {current} of {total}",
+      "summaryTitle": "Import complete",
+      "summaryDescription": "Your bulk import has finished.",
+      "summary": {
+        "created": "Products created",
+        "updated": "Products updated",
+        "failed": "Errors",
+        "skipped": "Duplicates skipped",
+        "total": "Total rows processed"
+      },
+      "viewProducts": "View products",
+      "importAnother": "Import another file",
+      "row": "Row",
+      "name": "Name",
+      "sku": "SKU",
+      "barcode": "Barcode",
+      "category": "Category",
+      "supplier": "Supplier",
+      "location": "Location",
+      "unit": "Unit",
+      "purchasePrice": "Purchase",
+      "sellingPrice": "Selling",
+      "stock": "Stock",
+      "status": "Status",
+      "valid": "Valid",
+      "invalid": "Invalid",
+      "existingMatch": "Existing: {name}",
+      "errors": {
+        "missingName": "Name is required",
+        "missingUnit": "Unit is required",
+        "missingPurchasePrice": "Purchase price is required",
+        "missingSellingPrice": "Selling price is required",
+        "negativePurchasePrice": "Purchase price cannot be negative",
+        "negativeSellingPrice": "Selling price cannot be negative",
+        "negativeStock": "Stock cannot be negative",
+        "negativeMinimumStock": "Minimum stock cannot be negative",
+        "missingCategory": "Category is required",
+        "missingLocation": "Storage location is required",
+        "invalidCategory": "Category not found",
+        "invalidSupplier": "Supplier not found",
+        "invalidLocation": "Storage location not found",
+        "duplicateSkuInFile": "Duplicate SKU in file",
+        "duplicateBarcodeInFile": "Duplicate barcode in file",
+        "duplicateSkuInDb": "SKU already exists",
+        "duplicateBarcodeInDb": "Barcode already exists",
+        "generic": "Something went wrong. Please try again.",
+        "noFile": "Please select a file.",
+        "emptyFile": "No product rows found in the file.",
+        "parseFailed": "Failed to parse file.",
+        "aiFailed": "AI extraction failed. Check your API key and try again.",
+        "noProductsFound": "No products found in the document.",
+        "importFailed": "Import failed.",
+        "missingDefaults": "Select default category and storage location."
+      }
+    },
+    "editProduct": "Edit",
+    "backToList": "Back to products",
+    "backToDetail": "Back to details",
+    "backToDashboard": "Back to dashboard",
+    "empty": "No products yet. Add your first product to get started.",
+    "resultsCount": "{count} products",
+    "filters": {
+      "searchPlaceholder": "Search by name, SKU, or barcode...",
+      "categoryAll": "All categories",
+      "categoryLabel": "Category",
+      "supplierAll": "All suppliers",
+      "supplierLabel": "Supplier",
+      "sortLabel": "Sort by",
+      "sortName": "Name",
+      "sortStock": "Current stock",
+      "sortCreated": "Created date",
+      "orderAsc": "Ascending",
+      "orderDesc": "Descending",
+      "reset": "Reset",
+      "apply": "Apply"
+    },
+    "table": {
+      "name": "Name",
+      "sku": "SKU",
+      "category": "Category",
+      "supplier": "Supplier",
+      "stock": "Stock",
+      "unit": "Unit",
+      "purchasePrice": "Purchase price",
+      "sellingPrice": "Selling price",
+      "location": "Location",
+      "actions": "Actions",
+      "view": "View",
+      "edit": "Edit",
+      "lowStock": "Low stock",
+      "noSku": "—"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "create": {
+      "title": "New Product",
+      "description": "Add a new product to your inventory.",
+      "missingDependencies": "You need at least one category and storage location before adding products."
+    },
+    "edit": {
+      "title": "Edit Product",
+      "titleWithName": "Edit {name}",
+      "description": "Update product information."
+    },
+    "detail": {
+      "title": "Product Details",
+      "description": "View all product information.",
+      "overview": "Overview",
+      "lastPurchasePrice": "Last purchase price",
+      "lastSupplier": "Last supplier",
+      "lastPurchaseDate": "Last purchase date"
+    },
+    "form": {
+      "name": "Name",
+      "sku": "SKU",
+      "barcode": "Barcode",
+      "category": "Category",
+      "supplier": "Supplier",
+      "supplierNone": "No supplier",
+      "location": "Storage location",
+      "unit": "Unit",
+      "purchasePrice": "Purchase price (€)",
+      "sellingPrice": "Selling price (€)",
+      "minimumStock": "Minimum stock",
+      "reorderQuantity": "Reorder quantity",
+      "preferredSupplier": "Preferred supplier",
+      "currentStock": "Current stock",
+      "submitCreate": "Create product",
+      "submitUpdate": "Save changes",
+      "cancel": "Cancel",
+      "sectionBasic": "Basic information",
+      "sectionPricing": "Pricing",
+      "sectionStock": "Stock",
+      "selectPlaceholder": "Select...",
+      "successCreate": "Product created successfully.",
+      "successUpdate": "Product updated successfully.",
+      "errorGeneric": "Something went wrong. Please try again."
+    },
+    "delete": {
+      "title": "Delete product",
+      "description": "Are you sure you want to delete \"{name}\"? This action cannot be undone.",
+      "confirm": "Delete",
+      "cancel": "Cancel",
+      "success": "Product deleted successfully.",
+      "error": "Failed to delete product."
+    },
+    "validation": {
+      "nameRequired": "Product name is required.",
+      "nameMax": "Name must be at most 255 characters.",
+      "skuMax": "SKU must be at most 100 characters.",
+      "skuUnique": "SKU already exists in your organization.",
+      "barcodeMax": "Barcode must be at most 100 characters.",
+      "barcodeUnique": "Barcode already exists in your organization.",
+      "unitRequired": "Unit is required.",
+      "unitMax": "Unit must be at most 50 characters.",
+      "priceInvalid": "Enter a valid price.",
+      "priceNegative": "Price cannot be negative.",
+      "stockInvalid": "Enter a valid stock quantity.",
+      "stockNegative": "Stock cannot be negative.",
+      "supplierRequired": "Supplier is required."
+    },
+    "errors": {
+      "loadFailed": "Failed to load products.",
+      "createFailed": "Failed to create product.",
+      "updateFailed": "Failed to update product.",
+      "deleteFailed": "Failed to delete product.",
+      "notFound": "Product not found.",
+      "validationFailed": "Please check the entered data.",
+      "invalidRelations": "Selected category, supplier, or location is invalid.",
+      "noOrganizationTitle": "No organization assigned",
+      "noOrganizationDescription": "Your user profile is not linked to an organization. Contact your administrator."
+    }
+  },
+  "suppliers": {
+    "title": "Suppliers",
+    "description": "Manage suppliers, contacts, and payment terms.",
+    "addSupplier": "New Supplier",
+    "backToList": "Back to suppliers",
+    "backToDetail": "Back to profile",
+    "empty": "No suppliers yet. Add your first supplier.",
+    "resultsCount": "{count} suppliers",
+    "filters": {
+      "searchPlaceholder": "Search by name, contact, VAT, city...",
+      "statusLabel": "Status",
+      "statusAll": "All",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "countryLabel": "Country",
+      "countryAll": "All countries",
+      "currencyLabel": "Currency",
+      "currencyAll": "All currencies",
+      "sortLabel": "Sort by",
+      "sortName": "Name",
+      "sortCity": "City",
+      "sortCountry": "Country",
+      "sortCreated": "Created date",
+      "orderAsc": "Ascending",
+      "orderDesc": "Descending",
+      "reset": "Reset",
+      "apply": "Apply"
+    },
+    "table": {
+      "company": "Company",
+      "contact": "Contact",
+      "location": "Location",
+      "products": "Products",
+      "status": "Status",
+      "actions": "Actions",
+      "view": "View",
+      "edit": "Edit"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "create": {
+      "title": "New Supplier",
+      "description": "Add a new supplier to your organization."
+    },
+    "edit": {
+      "title": "Edit Supplier",
+      "titleWithName": "Edit {name}",
+      "description": "Update supplier information."
+    },
+    "detail": {
+      "title": "Supplier Profile",
+      "overview": "Overview",
+      "contact": "Contact Information",
+      "products": "Products Supplied",
+      "receipts": "Goods Receipt History",
+      "totalPurchases": "Total Purchases",
+      "lastPurchase": "Last Purchase",
+      "inventoryValue": "Inventory Value Purchased",
+      "productCount": "Products",
+      "receiptCount": "Receipts",
+      "noProducts": "No linked products.",
+      "noReceipts": "No goods receipts.",
+      "viewProduct": "View product",
+      "viewReceipt": "View receipt",
+      "purchaseOrders": "Purchase Orders",
+      "openPurchaseOrders": "Open purchase orders",
+      "totalPurchaseOrders": "Total orders",
+      "totalPurchasedValue": "Total purchased value",
+      "lastOrderDate": "Last order date",
+      "viewPurchaseOrders": "View purchase orders"
+    },
+    "form": {
+      "sectionBasic": "Basic Information",
+      "sectionContact": "Contact",
+      "sectionAddress": "Address",
+      "sectionCommercial": "Commercial Terms",
+      "companyName": "Company Name",
+      "logo": "Logo",
+      "logoHint": "JPG, PNG or WebP — max 2 MB",
+      "contactName": "Contact Person",
+      "email": "Email",
+      "phone": "Phone",
+      "mobile": "Mobile",
+      "website": "Website",
+      "vatNumber": "VAT / Tax ID",
+      "address": "Address",
+      "city": "City",
+      "postalCode": "Postal Code",
+      "country": "Country",
+      "paymentTerms": "Payment Terms",
+      "currency": "Currency",
+      "notes": "Notes",
+      "isActive": "Active supplier",
+      "submitCreate": "Create Supplier",
+      "submitUpdate": "Save Changes",
+      "successCreate": "Supplier created successfully.",
+      "successUpdate": "Supplier updated successfully."
+    },
+    "delete": {
+      "title": "Delete Supplier",
+      "description": "Are you sure you want to delete \"{name}\"? The supplier will be soft-deleted.",
+      "confirm": "Delete",
+      "success": "Supplier deleted successfully.",
+      "error": "Failed to delete supplier."
+    },
+    "validation": {
+      "companyNameRequired": "Company name is required.",
+      "companyNameMax": "Company name must be at most 255 characters.",
+      "emailInvalid": "Enter a valid email address.",
+      "websiteInvalid": "Enter a valid URL.",
+      "currencyRequired": "Currency is required.",
+      "currencyMax": "Currency must be at most 3 characters."
+    },
+    "errors": {
+      "loadFailed": "Failed to load suppliers.",
+      "createFailed": "Failed to create supplier.",
+      "updateFailed": "Failed to update supplier.",
+      "deleteFailed": "Failed to delete supplier.",
+      "notFound": "Supplier not found.",
+      "validationFailed": "Please check the entered data.",
+      "noFile": "Please select a file.",
+      "invalidFileType": "Unsupported image format.",
+      "uploadFailed": "Logo upload failed.",
+      "storageNotConfigured": "Supabase Storage is not configured."
+    }
+  },
+  "goodsReceipt": {
+    "title": "Goods Receipt",
+    "description": "Record incoming goods — manually, from an invoice, or Excel file.",
+    "newReceipt": "New Goods Receipt",
+    "importInvoice": "Import Invoice (AI)",
+    "importExcel": "Import Excel",
+    "export": "Export",
+    "exportSuccess": "Export downloaded successfully.",
+    "backToList": "Back to receipts",
+    "empty": "No goods receipts yet. Create your first receipt.",
+    "resultsCount": "{count} receipts",
+    "stats": {
+      "todaysReceipts": "Today's Receipts",
+      "totalValueToday": "Total Value Today",
+      "pendingReceipts": "Pending Receipts",
+      "productsReceived": "Products Received"
+    },
+    "filters": {
+      "title": "Filters",
+      "searchPlaceholder": "Search by receipt number, invoice, or supplier...",
+      "statusLabel": "Status",
+      "statusAll": "All statuses",
+      "statusDraft": "Draft",
+      "statusPending": "Pending",
+      "statusCompleted": "Completed",
+      "statusCancelled": "Cancelled",
+      "sourceLabel": "Source",
+      "sourceAll": "All sources",
+      "sourceManual": "Manual",
+      "sourceAi": "AI Invoice",
+      "sourceExcel": "Excel",
+      "supplierLabel": "Supplier",
+      "supplierAll": "All suppliers",
+      "dateFrom": "From date",
+      "dateTo": "To date",
+      "apply": "Apply",
+      "reset": "Reset"
+    },
+    "table": {
+      "receiptNumber": "Receipt #",
+      "status": "Status",
+      "source": "Source",
+      "items": "Items",
+      "total": "Total",
+      "actions": "Actions",
+      "view": "View"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "create": {
+      "title": "New Goods Receipt",
+      "description": "Enter receipt details and product lines.",
+      "missingDependencies": "Products and a storage location are required before creating a receipt."
+    },
+    "detail": {
+      "title": "Receipt Details"
+    },
+    "form": {
+      "sectionHeader": "Receipt Details",
+      "sectionProducts": "Products",
+      "sectionTotals": "Totals",
+      "supplier": "Supplier",
+      "supplierNone": "No supplier",
+      "invoiceNumber": "Invoice Number",
+      "invoiceDate": "Invoice Date",
+      "deliveryDate": "Delivery Date",
+      "location": "Storage Location",
+      "notes": "Notes",
+      "product": "Product",
+      "quantity": "Quantity",
+      "unit": "Unit",
+      "purchasePrice": "Purchase Price (€)",
+      "vat": "VAT (%)",
+      "discount": "Discount (€)",
+      "total": "Total",
+      "addProduct": "Add Product",
+      "removeRow": "Remove row",
+      "subtotal": "Subtotal",
+      "vatTotal": "VAT",
+      "grandTotal": "Grand Total",
+      "saveDraft": "Save Draft",
+      "complete": "Complete Receipt",
+      "selectPlaceholder": "Select...",
+      "successCreate": "Receipt created and inventory updated.",
+      "successDraft": "Draft saved."
+    },
+    "delete": {
+      "confirm": "Delete",
+      "success": "Receipt deleted."
+    },
+    "validation": {
+      "locationRequired": "Storage location is required.",
+      "itemsRequired": "Add at least one product.",
+      "productRequired": "Product is required.",
+      "quantityInvalid": "Enter a valid quantity.",
+      "quantityPositive": "Quantity must be greater than zero.",
+      "priceInvalid": "Enter a valid price.",
+      "priceNegative": "Price cannot be negative.",
+      "unitRequired": "Unit is required.",
+      "vatInvalid": "Enter a valid VAT rate.",
+      "discountInvalid": "Enter a valid discount."
+    },
+    "import": {
+      "invoiceTitle": "AI Invoice Import",
+      "invoiceDescription": "Upload a PDF or image of an invoice. AI will extract the data automatically.",
+      "excelTitle": "Excel Import",
+      "excelDescription": "Bulk import products from an Excel template.",
+      "uploadTitle": "Drop file here or click to browse",
+      "uploadHint": "PDF, JPG, PNG, HEIC — up to 10 MB",
+      "excelUploadHint": "Drop .xlsx file or click to browse",
+      "downloadTemplate": "Download template",
+      "extracting": "AI is analyzing the invoice...",
+      "parsing": "Processing Excel file...",
+      "previewTitle": "Preview before import",
+      "createSupplier": "Create new supplier",
+      "match": "Match",
+      "action": "Action",
+      "actionAuto": "Auto-match",
+      "actionConfirm": "Confirm",
+      "actionCreate": "Create Product",
+      "actionSkip": "Skip",
+      "actionMap": "Map to Existing",
+      "mapToProduct": "Map to product",
+      "confidenceHigh": "High",
+      "confidenceMedium": "Medium",
+      "confidenceLow": "Low",
+      "confidenceNone": "None",
+      "confirm": "Confirm Import",
+      "success": "Receipt created successfully.",
+      "noFile": "Please select a file.",
+      "invalidFileType": "Unsupported file format.",
+      "aiNotConfigured": "OpenAI API key is not configured.",
+      "extractFailed": "Invoice extraction failed.",
+      "excelFailed": "Excel processing failed.",
+      "row": "Row",
+      "status": "Status",
+      "valid": "Valid",
+      "error": "Error",
+      "warning": "Warning",
+      "validRows": "Valid rows",
+      "errorRows": "Rows with errors",
+      "warningRows": "New products",
+      "willCreate": "Products marked as new will be created automatically during import.",
+      "importErrorsTitle": "Import could not be completed",
+      "errors": {
+        "missingName": "Missing name",
+        "missingQuantity": "Missing quantity",
+        "negativeQuantity": "Quantity must be positive",
+        "missingPrice": "Missing price",
+        "negativePrice": "Price cannot be negative",
+        "duplicateSku": "Duplicate SKU",
+        "productNotFound": "Product not found — will be created",
+        "locationRequired": "Warehouse is required.",
+        "categoryRequired": "No product category is configured. Create a category in Settings first.",
+        "noValidRows": "No valid rows to import.",
+        "warehouseNotFound": "Warehouse not found (ID: {id}).",
+        "supplierNotFound": "Supplier not found (ID: {id}).",
+        "supplierRequired": "Supplier is required.",
+        "invoiceNumberRequired": "Invoice number is required.",
+        "invoiceDateRequired": "Invoice date is required.",
+        "deliveryDateRequired": "Delivery date is required.",
+        "rowField": "Row {row}: {field}"
+      }
+    },
+    "errors": {
+      "loadFailed": "Failed to load receipts.",
+      "createFailed": "Failed to create receipt.",
+      "completeFailed": "Failed to complete receipt.",
+      "deleteFailed": "Failed to delete receipt.",
+      "exportFailed": "Export failed.",
+      "notFound": "Receipt not found.",
+      "validationFailed": "Please check the entered data."
+    }
+  },
+  "goodsIssue": {
+    "title": "Goods Issue",
+    "description": "Issue products from inventory to departments and locations.",
+    "newIssue": "New Goods Issue",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Export completed successfully.",
+    "backToList": "Back to issues",
+    "empty": "No goods issues yet. Create your first issue.",
+    "resultsCount": "{count} issues",
+    "stats": {
+      "todaysIssues": "Today's Issues",
+      "totalValueToday": "Total Value Today",
+      "pendingIssues": "Pending Issues",
+      "productsIssued": "Products Issued"
+    },
+    "departmentStats": {
+      "title": "Department Consumption",
+      "period": "Last 30 days (completed issues)"
+    },
+    "departments": {
+      "kitchen": "Kitchen",
+      "restaurant": "Restaurant",
+      "bar": "Bar",
+      "housekeeping": "Housekeeping",
+      "spa": "Spa",
+      "maintenance": "Maintenance"
+    },
+    "filters": {
+      "title": "Filters",
+      "searchPlaceholder": "Search by issue number, employee, or notes...",
+      "statusLabel": "Status",
+      "statusAll": "All statuses",
+      "statusDraft": "Draft",
+      "statusPending": "Pending",
+      "statusCompleted": "Completed",
+      "statusCancelled": "Cancelled",
+      "departmentLabel": "Department",
+      "departmentAll": "All departments",
+      "dateFrom": "From date",
+      "dateTo": "To date",
+      "reset": "Reset"
+    },
+    "table": {
+      "issueNumber": "Issue #",
+      "department": "Department",
+      "employee": "Employee",
+      "status": "Status",
+      "items": "Items",
+      "total": "Total",
+      "issueDate": "Date",
+      "actions": "Actions",
+      "view": "View"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "create": {
+      "title": "New Goods Issue",
+      "description": "Select department, add products, and issue from stock.",
+      "missingProducts": "Add products before creating a goods issue."
+    },
+    "detail": {
+      "title": "Issue Details",
+      "stockBefore": "Stock Before"
+    },
+    "form": {
+      "sectionHeader": "Issue Details",
+      "sectionProducts": "Products",
+      "sectionTotals": "Totals",
+      "issueNumber": "Issue Number",
+      "issueNumberAuto": "Auto-generated on save",
+      "department": "Department",
+      "employee": "Employee",
+      "issueDate": "Issue Date",
+      "notes": "Notes",
+      "product": "Product",
+      "searchProduct": "Search by name, SKU, or scan barcode...",
+      "barcodeHint": "Barcode scanner ready",
+      "quantity": "Quantity",
+      "currentStock": "Current Stock",
+      "unit": "Unit",
+      "costPrice": "Cost Price (€)",
+      "total": "Total",
+      "addProduct": "Add Product",
+      "removeRow": "Remove row",
+      "grandTotal": "Grand Total",
+      "saveDraft": "Save Draft",
+      "complete": "Complete Issue",
+      "selectPlaceholder": "Select...",
+      "successCreate": "Issue completed and stock updated.",
+      "successDraft": "Draft saved.",
+      "lowStockWarning": "Low stock after issue",
+      "belowMinimumWarning": "Will reach minimum stock",
+      "keyboardHint": "Tip: F2 to focus search · Ctrl+Enter to complete"
+    },
+    "delete": {
+      "confirm": "Delete",
+      "success": "Issue deleted."
+    },
+    "history": {
+      "title": "Inventory History",
+      "date": "Date",
+      "type": "Type",
+      "reference": "Reference",
+      "quantity": "Quantity",
+      "balance": "Balance",
+      "receipts": "Receipts",
+      "issues": "Issues",
+      "currentStock": "Current Stock",
+      "typeReceipt": "Receipt",
+      "typeIssue": "Issue",
+      "typeAdjustment": "Adjustment",
+      "directionIn": "In",
+      "directionOut": "Out"
+    },
+    "validation": {
+      "departmentRequired": "Department is required.",
+      "employeeRequired": "Employee name is required.",
+      "employeeMax": "Employee name is too long.",
+      "issueDateRequired": "Issue date is required.",
+      "issueDateInvalid": "Enter a valid date.",
+      "itemsRequired": "Add at least one product.",
+      "productRequired": "Product is required.",
+      "quantityInvalid": "Enter a valid quantity.",
+      "quantityPositive": "Quantity must be greater than zero.",
+      "quantityExceedsStock": "Quantity exceeds available stock.",
+      "costPriceInvalid": "Enter a valid cost price.",
+      "costPriceNegative": "Cost price cannot be negative.",
+      "unitRequired": "Unit is required."
+    },
+    "errors": {
+      "loadFailed": "Failed to load goods issues.",
+      "createFailed": "Failed to create goods issue.",
+      "completeFailed": "Failed to complete goods issue.",
+      "deleteFailed": "Failed to delete goods issue.",
+      "exportFailed": "Export failed.",
+      "notFound": "Goods issue not found.",
+      "validationFailed": "Please check the entered data.",
+      "settingsFailed": "Failed to update settings."
+    }
+  },
+  "stockCount": {
+    "title": "Stock Count",
+    "description": "Physical inventory counts by warehouse.",
+    "newCount": "New Count",
+    "backToList": "Back to counts",
+    "empty": "No stock counts yet.",
+    "resultsCount": "{count} counts",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Export completed.",
+    "stats": {
+      "activeCounts": "Active counts",
+      "completedToday": "Completed today",
+      "totalVarianceToday": "Variance today"
+    },
+    "filters": {
+      "title": "Filters",
+      "searchPlaceholder": "Search counts...",
+      "statusLabel": "Status",
+      "statusAll": "All",
+      "statusDraft": "Draft",
+      "statusInProgress": "In Progress",
+      "statusCompleted": "Completed",
+      "locationLabel": "Warehouse",
+      "locationAll": "All warehouses",
+      "dateFrom": "From",
+      "dateTo": "To",
+      "reset": "Reset"
+    },
+    "table": {
+      "countNumber": "Count #",
+      "location": "Warehouse",
+      "employee": "Employee",
+      "status": "Status",
+      "items": "Items",
+      "variance": "Variance",
+      "actions": "Actions",
+      "view": "View",
+      "createdAt": "Date"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "create": {
+      "title": "New Stock Count",
+      "description": "Count products at a warehouse.",
+      "missingLocations": "Add a warehouse first."
+    },
+    "edit": {
+      "title": "Edit Count"
+    },
+    "detail": {
+      "title": "Count Details",
+      "complete": "Complete Count",
+      "signature": "Employee signature",
+      "signatureRequired": "Signature required",
+      "exportPdf": "Export PDF",
+      "totalVariance": "Total variance"
+    },
+    "form": {
+      "sectionHeader": "Count Details",
+      "sectionProducts": "Products",
+      "location": "Warehouse",
+      "employee": "Employee",
+      "notes": "Notes",
+      "product": "Product",
+      "searchProduct": "Search or scan barcode...",
+      "barcodeHint": "Barcode ready",
+      "expectedQuantity": "Expected",
+      "countedQuantity": "Counted",
+      "difference": "Difference",
+      "varianceValue": "Variance value",
+      "unit": "Unit",
+      "addProduct": "Add product",
+      "removeRow": "Remove",
+      "saveDraft": "Save Draft",
+      "startCount": "Start Count",
+      "complete": "Complete",
+      "selectPlaceholder": "Select...",
+      "successCreate": "Count completed.",
+      "successDraft": "Draft saved.",
+      "loadLocationProducts": "Load warehouse products",
+      "expected": "Expected",
+      "counted": "Counted",
+      "variance": "Variance value",
+      "signature": "Employee signature",
+      "signatureHint": "Sign before completing the count",
+      "saveInProgress": "Saving…",
+      "loadProducts": "Load warehouse products",
+      "noProducts": "No products in this warehouse",
+      "scanBarcode": "Scan barcode",
+      "scanPlaceholder": "Scan or type barcode...",
+      "unknownBarcode": "Unknown barcode",
+      "sku": "SKU",
+      "barcode": "Barcode",
+      "statsProductsCounted": "Products counted",
+      "statsTotalUnits": "Total counted units",
+      "statsWithDifferences": "Products with differences",
+      "statsCompletion": "Completion",
+      "filterShow": "Show",
+      "filterAll": "All",
+      "filterNotCounted": "Not Counted",
+      "filterDifferencesOnly": "Differences Only",
+      "filterEmpty": "No products match this filter."
+    },
+    "delete": {
+      "confirm": "Delete",
+      "success": "Count deleted."
+    },
+    "validation": {
+      "locationRequired": "Warehouse required.",
+      "employeeRequired": "Employee required.",
+      "itemsRequired": "Add products.",
+      "countedRequired": "Counted qty required to complete."
+    },
+    "errors": {
+      "loadFailed": "Failed to load.",
+      "createFailed": "Failed to create.",
+      "updateFailed": "Failed to update count.",
+      "completeFailed": "Failed to complete.",
+      "deleteFailed": "Failed to delete.",
+      "exportFailed": "Export failed.",
+      "notFound": "Not found.",
+      "validationFailed": "Check entered data."
+    }
+  },
+  "stockTransfer": {
+    "title": "Stock Transfers",
+    "description": "Move stock between warehouses.",
+    "newTransfer": "New Transfer",
+    "backToList": "Back to transfers",
+    "empty": "No transfers yet.",
+    "resultsCount": "{count} transfers",
+    "stats": {
+      "pendingTransfers": "Pending",
+      "sentToday": "Sent today",
+      "receivedToday": "Received today"
+    },
+    "filters": {
+      "title": "Filters",
+      "searchPlaceholder": "Search transfers...",
+      "statusLabel": "Status",
+      "statusAll": "All",
+      "statusDraft": "Draft",
+      "statusSent": "Sent",
+      "statusReceived": "Received",
+      "statusCancelled": "Cancelled",
+      "reset": "Reset"
+    },
+    "table": {
+      "transferNumber": "Transfer #",
+      "source": "Source",
+      "destination": "Destination",
+      "status": "Status",
+      "items": "Items",
+      "actions": "Actions",
+      "view": "View",
+      "createdAt": "Date"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "create": {
+      "title": "New Transfer",
+      "description": "Transfer products between warehouses.",
+      "missingLocations": "Add warehouses first."
+    },
+    "detail": {
+      "title": "Transfer Details",
+      "send": "Mark Sent",
+      "receive": "Receive",
+      "cancel": "Cancel",
+      "sendSuccess": "Transfer sent.",
+      "receiveSuccess": "Transfer received.",
+      "cancelSuccess": "Transfer cancelled.",
+      "sentAt": "Sent at",
+      "receivedAt": "Received at"
+    },
+    "form": {
+      "sectionHeader": "Transfer Details",
+      "sectionProducts": "Products",
+      "source": "Source warehouse",
+      "destination": "Destination warehouse",
+      "notes": "Notes",
+      "product": "Product",
+      "searchProduct": "Search or scan...",
+      "barcodeHint": "Barcode ready",
+      "quantity": "Quantity",
+      "currentStock": "Stock",
+      "unit": "Unit",
+      "addProduct": "Add product",
+      "removeRow": "Remove",
+      "saveDraft": "Save Draft",
+      "send": "Send Transfer",
+      "selectPlaceholder": "Select...",
+      "successCreate": "Transfer received and stock updated.",
+      "successDraft": "Draft saved."
+    },
+    "delete": {
+      "confirm": "Delete",
+      "success": "Transfer deleted."
+    },
+    "validation": {
+      "sameLocation": "Source and destination must differ.",
+      "itemsRequired": "Add products.",
+      "quantityExceedsStock": "Exceeds available stock."
+    },
+    "errors": {
+      "loadFailed": "Failed to load.",
+      "createFailed": "Failed to create.",
+      "sendFailed": "Failed to send.",
+      "receiveFailed": "Failed to receive.",
+      "cancelFailed": "Failed to cancel.",
+      "deleteFailed": "Failed to delete.",
+      "notFound": "Not found.",
+      "validationFailed": "Check entered data."
+    }
+  },
+  "stockAdjustment": {
+    "title": "Stock Adjustments",
+    "description": "Adjust stock for damage, expiry, theft, and corrections.",
+    "newAdjustment": "New Adjustment",
+    "backToList": "Back to adjustments",
+    "empty": "No adjustments yet.",
+    "resultsCount": "{count} adjustments",
+    "stats": {
+      "pendingAdjustments": "Pending",
+      "completedToday": "Completed today",
+      "totalValueToday": "Value today"
+    },
+    "filters": {
+      "title": "Filters",
+      "searchPlaceholder": "Search adjustments...",
+      "statusLabel": "Status",
+      "statusAll": "All",
+      "statusDraft": "Draft",
+      "statusCompleted": "Completed",
+      "statusCancelled": "Cancelled",
+      "reasonLabel": "Reason",
+      "reasonAll": "All reasons",
+      "locationLabel": "Warehouse",
+      "locationAll": "All",
+      "reset": "Reset"
+    },
+    "table": {
+      "adjustmentNumber": "Adjustment #",
+      "location": "Warehouse",
+      "employee": "Employee",
+      "reason": "Reason",
+      "status": "Status",
+      "items": "Items",
+      "total": "Total",
+      "createdAt": "Date",
+      "actions": "Actions",
+      "view": "View"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "create": {
+      "title": "New Adjustment",
+      "description": "Record a stock adjustment.",
+      "missingLocations": "Add a warehouse first."
+    },
+    "detail": {
+      "title": "Adjustment Details"
+    },
+    "form": {
+      "sectionHeader": "Adjustment Details",
+      "sectionProducts": "Products",
+      "location": "Warehouse",
+      "reason": "Reason",
+      "employee": "Employee",
+      "notes": "Notes",
+      "product": "Product",
+      "searchProduct": "Search or scan...",
+      "barcodeHint": "Barcode ready",
+      "quantityChange": "Qty change (+/-)",
+      "quantityBefore": "Stock before",
+      "unit": "Unit",
+      "lineTotal": "Line total",
+      "grandTotal": "Grand total",
+      "addProduct": "Add product",
+      "removeRow": "Remove",
+      "saveDraft": "Save Draft",
+      "complete": "Complete",
+      "selectPlaceholder": "Select...",
+      "successCreate": "Adjustment completed.",
+      "successDraft": "Draft saved."
+    },
+    "reasons": {
+      "inventoryDifference": "Inventory difference",
+      "damage": "Damage",
+      "expired": "Expired",
+      "theft": "Theft",
+      "manualCorrection": "Manual correction",
+      "other": "Other"
+    },
+    "delete": {
+      "confirm": "Delete",
+      "success": "Adjustment deleted."
+    },
+    "validation": {
+      "itemsRequired": "Add products.",
+      "quantityRequired": "Enter quantity change."
+    },
+    "errors": {
+      "loadFailed": "Failed to load.",
+      "createFailed": "Failed to create.",
+      "completeFailed": "Failed to complete.",
+      "deleteFailed": "Failed to delete.",
+      "notFound": "Not found.",
+      "validationFailed": "Check entered data."
+    }
+  },
+  "inventoryLedger": {
+    "title": "Inventory Transactions",
+    "description": "Complete immutable history of all stock movements.",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Export completed.",
+    "empty": "No transactions yet.",
+    "resultsCount": "{count} transactions",
+    "filters": {
+      "title": "Filters",
+      "searchPlaceholder": "Search transactions...",
+      "typeLabel": "Type",
+      "typeAll": "All types",
+      "typeIn": "In",
+      "typeOut": "Out",
+      "typeAdjustment": "Adjustment",
+      "referenceTypeLabel": "Source",
+      "referenceTypeAll": "All sources",
+      "locationLabel": "Warehouse",
+      "locationAll": "All warehouses",
+      "dateFrom": "From",
+      "dateTo": "To",
+      "reset": "Reset"
+    },
+    "table": {
+      "date": "Date",
+      "product": "Product",
+      "warehouse": "Warehouse",
+      "type": "Type",
+      "referenceType": "Source",
+      "quantityIn": "Qty In",
+      "quantityOut": "Qty Out",
+      "balanceAfter": "Balance",
+      "reference": "Reference",
+      "notes": "Notes",
+      "viewReference": "View document"
+    },
+    "referenceTypes": {
+      "goodsReceipt": "Goods Receipt",
+      "goodsIssue": "Goods Issue",
+      "stockCount": "Stock Count",
+      "stockTransfer": "Transfer",
+      "stockAdjustment": "Adjustment",
+      "adjustment": "Manual"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "errors": {
+      "loadFailed": "Failed to load.",
+      "exportFailed": "Export failed."
+    }
+  },
+  "purchaseOrder": {
+    "title": "Purchase Orders",
+    "description": "Create, approve, receive and track supplier purchase orders.",
+    "newOrder": "New Purchase Order",
+    "backToList": "Back to purchase orders",
+    "empty": "No purchase orders yet.",
+    "resultsCount": "{count} orders found",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Export ready.",
+    "create": {
+      "title": "Create Purchase Order",
+      "description": "Add products and send to supplier or save as draft.",
+      "missingDependencies": "You need at least one supplier and warehouse before creating purchase orders."
+    },
+    "stats": {
+      "openOrders": "Open purchase orders",
+      "waitingDelivery": "Orders waiting delivery",
+      "receivedToday": "Orders received today",
+      "purchaseValueThisMonth": "Purchase value this month"
+    },
+    "filters": {
+      "title": "Filters",
+      "searchPlaceholder": "Search order number, reference, supplier...",
+      "statusLabel": "Status",
+      "statusAll": "All statuses",
+      "statusDraft": "Draft",
+      "statusSent": "Sent",
+      "statusPartiallyReceived": "Partially received",
+      "statusReceived": "Received",
+      "statusCancelled": "Cancelled",
+      "supplierLabel": "Supplier",
+      "supplierAll": "All suppliers",
+      "locationLabel": "Warehouse",
+      "locationAll": "All warehouses",
+      "dateFrom": "From date",
+      "dateTo": "To date",
+      "reset": "Reset filters"
+    },
+    "table": {
+      "orderNumber": "Order number",
+      "supplier": "Supplier",
+      "warehouse": "Warehouse",
+      "status": "Status",
+      "total": "Total value",
+      "createdAt": "Created",
+      "expectedDelivery": "Expected delivery",
+      "actions": "Actions",
+      "view": "View"
+    },
+    "form": {
+      "sectionHeader": "Order details",
+      "sectionProducts": "Order items",
+      "supplier": "Supplier",
+      "warehouse": "Warehouse",
+      "expectedDelivery": "Expected delivery date",
+      "reference": "Reference number",
+      "notes": "Notes",
+      "product": "Product",
+      "searchProduct": "Search by name, SKU or barcode",
+      "barcodeHint": "Scan or type barcode",
+      "quantity": "Quantity",
+      "unit": "Unit",
+      "purchasePrice": "Purchase price",
+      "vatRate": "Tax (%)",
+      "discount": "Discount (%)",
+      "lineTotal": "Line total",
+      "subtotal": "Subtotal",
+      "vatTotal": "Tax total",
+      "discountTotal": "Discount total",
+      "grandTotal": "Grand total",
+      "addProduct": "Add product",
+      "removeRow": "Remove",
+      "saveDraft": "Save as draft",
+      "send": "Send order",
+      "selectPlaceholder": "Select...",
+      "successCreate": "Purchase order sent.",
+      "successDraft": "Draft saved."
+    },
+    "detail": {
+      "description": "Purchase order details and receiving.",
+      "orderNumber": "Order number",
+      "supplier": "Supplier",
+      "warehouse": "Warehouse",
+      "reference": "Reference",
+      "expectedDelivery": "Expected delivery",
+      "notes": "Notes",
+      "status": "Status",
+      "products": "Ordered items",
+      "quantityOrdered": "Ordered",
+      "quantityReceived": "Received",
+      "quantityRemaining": "Remaining",
+      "statusTimeline": "Status timeline",
+      "timelineDraft": "Draft created",
+      "timelineSent": "Sent to supplier",
+      "timelinePartial": "Partially received",
+      "timelineReceived": "Fully received",
+      "timelineCancelled": "Cancelled",
+      "send": "Send to supplier",
+      "cancel": "Cancel order",
+      "receive": "Receive goods",
+      "delete": "Delete draft",
+      "sendSuccess": "Order sent.",
+      "cancelSuccess": "Order cancelled.",
+      "receiveSuccess": "Goods received.",
+      "deleteSuccess": "Order deleted.",
+      "receiveDialogTitle": "Receive goods",
+      "receiveDialogDescription": "Enter quantities received. Partial receiving is supported.",
+      "receiveQuantity": "Quantity to receive",
+      "receiveConfirm": "Confirm receipt"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "validation": {
+      "itemsRequired": "Add at least one product."
+    },
+    "errors": {
+      "loadFailed": "Failed to load purchase orders.",
+      "createFailed": "Failed to create purchase order.",
+      "sendFailed": "Failed to send order.",
+      "cancelFailed": "Failed to cancel order.",
+      "deleteFailed": "Failed to delete order.",
+      "receiveFailed": "Failed to receive goods.",
+      "exportFailed": "Export failed.",
+      "notFound": "Purchase order not found.",
+      "validationFailed": "Validation failed.",
+      "generic": "Something went wrong."
+    }
+  },
+  "lowStockAlerts": {
+    "title": "Low Stock",
+    "description": "Products at or below minimum stock levels that require attention.",
+    "disabledDescription": "Low stock alerts are currently disabled in settings.",
+    "disabledMessage": "Enable low stock alerts in Settings to track products below minimum stock.",
+    "empty": "All products are above minimum stock levels.",
+    "resultsCount": "{count} alerts found",
+    "orderNow": "Order now",
+    "orderSuccess": "Purchase order draft created.",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Report ready.",
+    "stats": {
+      "totalAlerts": "Total alerts",
+      "critical": "Out of stock",
+      "low": "Below minimum"
+    },
+    "status": {
+      "healthy": "In stock",
+      "low": "Low stock",
+      "critical": "Out of stock"
+    },
+    "filters": {
+      "searchPlaceholder": "Search product, SKU, barcode...",
+      "locationLabel": "Warehouse",
+      "locationAll": "All warehouses",
+      "categoryLabel": "Category",
+      "categoryAll": "All categories",
+      "supplierLabel": "Supplier",
+      "supplierAll": "All suppliers",
+      "reset": "Reset filters"
+    },
+    "table": {
+      "product": "Product",
+      "sku": "SKU",
+      "warehouse": "Warehouse",
+      "currentStock": "Current stock",
+      "minimumStock": "Minimum stock",
+      "supplier": "Supplier",
+      "reorderQty": "Suggested reorder",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "errors": {
+      "orderFailed": "Failed to create purchase order.",
+      "exportFailed": "Export failed.",
+      "settingsFailed": "Failed to update settings."
+    }
+  },
+  "barcode": {
+    "searchProduct": "Search or scan barcode...",
+    "selectPlaceholder": "Select product",
+    "barcodeHint": "Barcode scanner ready",
+    "cameraScan": "Camera",
+    "cameraTitle": "Scan barcode",
+    "cameraHint": "Point camera at barcode. Scanning continuously.",
+    "notFoundTitle": "Product not found",
+    "notFoundDescription": "No product matches this barcode.",
+    "createProduct": "Create new product",
+    "scanAgain": "Scan again",
+    "panel": {
+      "title": "Barcode & labels",
+      "format": "Barcode format",
+      "generate": "Generate barcode",
+      "preview": "Preview",
+      "download": "Download PNG",
+      "printLabels": "Print labels",
+      "labelSize": "Label size",
+      "a4": "A4 sheet",
+      "thermal": "Thermal label",
+      "showName": "Product name",
+      "showSku": "SKU",
+      "showBarcode": "Barcode value",
+      "showPrice": "Price",
+      "saveBarcode": "Save barcode",
+      "saved": "Barcode saved.",
+      "error": "Failed to save barcode.",
+      "formats": {
+        "EAN13": "EAN-13",
+        "CODE128": "Code 128",
+        "QRCODE": "QR Code"
+      }
+    },
+    "stockCountScan": "Scan product to count"
+  },
+  "auditLog": {
+    "title": "Audit Log",
+    "description": "Immutable history of all inventory actions.",
+    "empty": "No audit entries found.",
+    "timeline": {
+      "title": "Activity history",
+      "empty": "No activity recorded yet."
+    },
+    "stats": {
+      "todayActivities": "Today's activities",
+      "activeUsers": "Active users today"
+    },
+    "filters": {
+      "search": "Search entity, user...",
+      "dateFrom": "From",
+      "dateTo": "To",
+      "user": "User",
+      "module": "Module",
+      "action": "Action",
+      "warehouse": "Warehouse",
+      "all": "All",
+      "reset": "Reset filters"
+    },
+    "table": {
+      "date": "Date & time",
+      "user": "User",
+      "module": "Module",
+      "action": "Action",
+      "entity": "Entity",
+      "ip": "IP",
+      "device": "Device / browser"
+    },
+    "export": {
+      "excel": "Export Excel",
+      "csv": "Export CSV",
+      "pdf": "Export PDF",
+      "success": "Export ready.",
+      "failed": "Export failed."
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "pageInfo": "Page {page} of {totalPages}"
+    },
+    "modules": {
+      "PRODUCT": "Product",
+      "SUPPLIER": "Supplier",
+      "GOODS_RECEIPT": "Goods receipt",
+      "GOODS_ISSUE": "Goods issue",
+      "STOCK_TRANSFER": "Stock transfer",
+      "STOCK_ADJUSTMENT": "Stock adjustment",
+      "STOCK_COUNT": "Stock count",
+      "PURCHASE_ORDER": "Purchase order",
+      "AUTH": "Authentication"
+    },
+    "actions": {
+      "CREATE": "Create",
+      "UPDATE": "Update",
+      "DELETE": "Delete",
+      "RECEIVE": "Receive",
+      "ISSUE": "Issue",
+      "TRANSFER": "Transfer",
+      "ADJUST": "Adjust",
+      "COUNT": "Count",
+      "SEND": "Send",
+      "CANCEL": "Cancel",
+      "COMPLETE": "Complete",
+      "LOGIN": "Sign In",
+      "LOGOUT": "Logout"
+    },
+    "errors": {
+      "accessDenied": "You do not have access to the audit log.",
+      "exportFailed": "Export failed.",
+      "noOrganizationTitle": "Organization required",
+      "noOrganizationDescription": "You must belong to an organization to view the audit log."
+    }
+  },
+  "aiCopilot": {
+    "title": "AI Assistant",
+    "subtitle": "Your inventory expert — products, stock, orders, and more.",
+    "fab": "AI Assistant",
+    "askPlaceholder": "Ask about inventory…",
+    "askButton": "Ask",
+    "thinking": "Analyzing…",
+    "suggestionsTitle": "Suggestions",
+    "quickActionsTitle": "Quick actions",
+    "recommendationsTitle": "Today's recommendations",
+    "close": "Close",
+    "insightsTitle": "AI insights",
+    "askAboutProduct": "Ask AI about this product",
+    "generatePo": "Generate Purchase Order",
+    "explainLowStock": "Explain",
+    "pageHelp": "Ask AI",
+    "greeting": {
+      "morning": "Good morning!",
+      "afternoon": "Good afternoon!",
+      "evening": "Good evening!"
+    },
+    "empty": {
+      "headline": "Welcome to Invento 👋",
+      "tipImportExcel": "Import an Excel file to get started quickly",
+      "tipImportInvoice": "Import an invoice with AI-assisted goods receipt",
+      "tipCreateManual": "Create products manually in Products",
+      "tipDemoData": "Load demo data from Settings"
+    },
+    "briefing": {
+      "headline": "Today's recommendations",
+      "orderProduct": "Order {name} — {stock} {unit} left (min {min})",
+      "pendingOrders": "{count} purchase order(s) awaiting delivery",
+      "openCounts": "{count} stock count(s) in progress",
+      "countOverdue": "Inventory count is overdue",
+      "outOfStock": "{count} product(s) out of stock",
+      "noCritical": "No critical issues detected"
+    },
+    "insights": {
+      "runoutSoon": "{name} will likely run out in about {days} days",
+      "belowMinimum": "{name} is below minimum stock",
+      "inventoryDays": "You have enough inventory for approximately {days} days",
+      "purchasingTrend": "Purchasing {direction} {percent}% this month",
+      "increased": "increased",
+      "decreased": "decreased",
+      "receivedToday": "€{value} received in goods today"
+    },
+    "quickActions": {
+      "generate-po": "Generate Purchase Order",
+      "create-receipt": "Create Goods Receipt",
+      "find-product": "Find Product",
+      "open-suppliers": "Open Suppliers",
+      "show-inventory": "Show Inventory",
+      "open-stock-count": "Open Stock Count",
+      "show-audit-log": "Show Audit Log",
+      "find-expensive": "Find Expensive Products",
+      "find-dead-stock": "Find Dead Stock",
+      "show-low-stock": "Show Low Stock"
+    },
+    "suggestions": {
+      "orderToday": "What should I order today?",
+      "runningLow": "Which products are running low?",
+      "unusualMovement": "Show unusual stock movement",
+      "moneyTied": "Where is most money tied in inventory?",
+      "summarizeToday": "Summarize today's activity",
+      "findNoBarcode": "Which products have no barcode?",
+      "deadStock": "Find dead stock",
+      "expensiveProducts": "Find expensive products",
+      "increaseMinimum": "Should I increase minimum stock?",
+      "consumptionRate": "How fast is this product consumed?",
+      "mainSupplier": "Which supplier offers it most often?",
+      "keepItem": "Should I keep this item?",
+      "topSuppliers": "Who are my top suppliers?",
+      "recentReceipts": "Show recent goods receipts",
+      "supplierHistory": "Summarize supplier history",
+      "howReceiptWorks": "How do Goods Receipts work?",
+      "importHelp": "How do I import an invoice?",
+      "receiptSummary": "Summarize this receipt",
+      "generatePo": "Generate Purchase Order",
+      "poVsReceipt": "What's the difference between PO and Goods Receipt?",
+      "orderStatus": "Explain this order status",
+      "issueHelp": "How do Goods Issues work?",
+      "transferHelp": "How do I transfer inventory?",
+      "adjustmentHelp": "How do stock adjustments work?",
+      "stockCountHelp": "Explain Stock Count",
+      "explainDifferences": "Explain count differences",
+      "explainAll": "Explain why products are low",
+      "demoDataHelp": "How do I load demo data?"
+    },
+    "po": {
+      "reasonConsumption": "Average consumption is {rate}/day",
+      "reasonBelowMin": "Below minimum stock level"
+    },
+    "responses": {
+      "orderTodayTitle": "Suggested orders for today",
+      "noLowStock": "All products are above minimum stock.",
+      "poLine": "Current: {current} · Min: {minimum} · Suggested: {suggested} {unit}",
+      "lowStockTitle": "Products running low",
+      "stockLine": "Current: {current} · Min: {minimum} {unit}",
+      "belowMinimumReason": "Below minimum stock",
+      "movementTitle": "Unusual stock movement (last 7 days)",
+      "movementLine": "{name}: {qty} ({type})",
+      "noMovement": "No significant movement detected.",
+      "moneyTitle": "Top inventory value (total €{total})",
+      "todayTitle": "Today's activity",
+      "todayReceived": "Goods received: {count}",
+      "todayIssued": "Goods issued: {count}",
+      "todayTransfers": "Transfers: {count}",
+      "todayLowStock": "Low stock alerts: {count}",
+      "deadStockTitle": "Dead stock candidates",
+      "noRecentUsage": "No recent usage in 30 days",
+      "noDeadStock": "No dead stock detected.",
+      "expensiveTitle": "Most expensive products",
+      "noBarcodeTitle": "Products without barcode",
+      "noBarcodeCount": "{count} product(s) missing a barcode",
+      "genericHelp": "Select a suggestion or use quick actions below.",
+      "productNotFound": "Product not found.",
+      "countNotFound": "Stock count not found."
+    },
+    "help": {
+      "receiptTitle": "Goods Receipts",
+      "receipt1": "Record incoming stock from suppliers with invoice details.",
+      "receipt2": "Each line updates product stock and purchase price.",
+      "receipt3": "Import Excel invoices or enter manually.",
+      "countTitle": "Stock Count",
+      "count1": "Compare expected vs counted quantities per product.",
+      "count2": "Differences create adjustment transactions.",
+      "count3": "Complete the count to update inventory.",
+      "poVsReceiptTitle": "Purchase Order vs Goods Receipt",
+      "poVsReceipt1": "Purchase Order: plan what to buy from a supplier.",
+      "poVsReceipt2": "Goods Receipt: record what actually arrived.",
+      "transferTitle": "Stock Transfers",
+      "transfer1": "Move stock between warehouses or locations.",
+      "transfer2": "Both locations are updated in one transaction."
+    },
+    "product": {
+      "increaseMinYes": "Yes — only ~{days} days of stock left at current usage.",
+      "increaseMinNo": "Minimum stock looks adequate for current consumption.",
+      "consumption": "Average consumption: {rate} {unit}/day",
+      "noConsumption": "No recent consumption recorded.",
+      "supplier": "Primary supplier: {name}",
+      "noSupplier": "No supplier assigned.",
+      "keepYes": "Keep this item — active usage or below minimum.",
+      "keepReview": "Consider reviewing — low movement and above minimum.",
+      "summary": "Stock: {stock} {unit} · Min: {min} · Category: {category}"
+    },
+    "count": {
+      "explainTitle": "Count differences explained",
+      "noVariance": "No differences — count matches expected stock.",
+      "varianceLine": "Expected: {expected} · Counted: {counted} · Diff: {diff} {unit}",
+      "possibleReasons": "Possible reasons listed below",
+      "reason1": "Recent kitchen usage",
+      "reason2": "Waste or spoilage",
+      "reason3": "Unrecorded goods issue",
+      "reason4": "Manual counting error"
+    },
+    "import": {
+      "headline": "Import summary",
+      "products": "{count} products imported",
+      "newProducts": "{count} new product(s) created",
+      "priceUp": "{count} price increase(s)",
+      "priceDown": "{count} price decrease(s)",
+      "success": "Inventory updated successfully"
+    },
+    "errors": {
+      "loadFailed": "Could not load AI assistant.",
+      "askFailed": "Could not process your question."
+    }
+  },
+  "businessProfile": {
+    "types": {
+      "RESTAURANT": "Restaurant",
+      "HOTEL": "Hotel",
+      "CAFE": "Café",
+      "BAR": "Bar",
+      "WAREHOUSE": "Warehouse",
+      "RETAIL": "Retail"
+    },
+    "departments": {
+      "RESTAURANT": {
+        "KITCHEN": "Kitchen",
+        "BAR": "Bar",
+        "RESTAURANT": "Cleaning",
+        "HOUSEKEEPING": "Management",
+        "MAINTENANCE": "Maintenance"
+      },
+      "HOTEL": {
+        "KITCHEN": "Kitchen",
+        "HOUSEKEEPING": "Housekeeping",
+        "SPA": "Spa",
+        "MAINTENANCE": "Maintenance"
+      },
+      "CAFE": {
+        "KITCHEN": "Kitchen",
+        "BAR": "Bar",
+        "RESTAURANT": "Storage"
+      },
+      "BAR": {
+        "BAR": "Bar",
+        "KITCHEN": "Kitchen",
+        "RESTAURANT": "Storage"
+      },
+      "WAREHOUSE": {
+        "KITCHEN": "Receiving",
+        "RESTAURANT": "Dispatch",
+        "BAR": "Transfer"
+      },
+      "RETAIL": {
+        "KITCHEN": "Store",
+        "RESTAURANT": "Backroom",
+        "BAR": "Inventory"
+      }
+    }
+  }
+}

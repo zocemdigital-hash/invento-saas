@@ -1,0 +1,3 @@
+-- AlterEnum
+ALTER TYPE "OrganizationType" ADD VALUE IF NOT EXISTS 'WAREHOUSE';
+ALTER TYPE "OrganizationType" ADD VALUE IF NOT EXISTS 'RETAIL';

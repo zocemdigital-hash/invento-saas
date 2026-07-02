@@ -1,0 +1,2073 @@
+{
+  "common": {
+    "appName": "Invento",
+    "appTagline": "Pametno upravljanje zalihama",
+    "getStarted": "Započni",
+    "login": "Prijava",
+    "signUp": "Registracija",
+    "cancel": "Odustani",
+    "confirm": "Potvrdi",
+    "confirmCompleteTitle": "Dovršiti ovaj dokument?",
+    "confirmCompleteDescription": "Razine zaliha će se ažurirati. Ova radnja se ne može poništiti.",
+    "confirmDeleteTitle": "Obrisati ovaj dokument?",
+    "confirmDeleteDescription": "Ova radnja je trajna i ne može se poništiti.",
+    "confirmCancelTitle": "Otkazati ovaj dokument?",
+    "confirmCancelDescription": "Dokument će biti označen kao otkazan.",
+    "confirmSendTitle": "Poslati ovaj dokument?",
+    "confirmSendDescription": "Dokument će biti označen kao poslan i više se ne može uređivati.",
+    "confirmReceiveTitle": "Potvrditi primitak?",
+    "confirmReceiveDescription": "Razine zaliha će se ažurirati. Ova radnja se ne može poništiti.",
+    "toggleTheme": "Promijeni temu",
+    "loading": "Učitavanje...",
+    "save": "Spremi"
+  },
+  "nav": {
+    "inventory": "Inventura",
+    "goodsIssue": "Izdavanje robe",
+    "stockTransfers": "Transferi zaliha",
+    "stockAdjustments": "Korekcije zaliha",
+    "stockCount": "Inventura",
+    "comingSoon": "Uskoro",
+    "inventoryLedger": "Knjiga inventara"
+  },
+  "landing": {
+    "nav": {
+      "features": "Značajke",
+      "about": "O nama"
+    },
+    "hero": {
+      "badge": "Pametno upravljanje zalihama",
+      "title": "Potpuna kontrola nad zalihama",
+      "description": "Moderna platforma za restorane, hotele, maloprodaju, skladišta i više. Pratite zalihe, kretanje robe, dobavljače i izvještaje — sve na jednom mjestu.",
+      "primaryCta": "Započni besplatno",
+      "secondaryCta": "Prijava"
+    },
+    "features": {
+      "title": "Sve što vam treba za učinkovito upravljanje zalihama",
+      "description": "Alati dizajnirani za brzu i preciznu kontrolu zaliha u svim vrstama poslovanja.",
+      "items": {
+        "inventory": {
+          "title": "Praćenje zaliha",
+          "description": "Pratite stanje zaliha u stvarnom vremenu s automatskim upozorenjima o niskim razinama."
+        },
+        "movements": {
+          "title": "Kretanje robe",
+          "description": "Evidentirajte ulaze, izlaze i transfer između lokacija s potpunom poviješću promjena."
+        },
+        "suppliers": {
+          "title": "Dobavljači",
+          "description": "Upravljajte kontaktima dobavljača, narudžbama i cijenama na jednom mjestu."
+        },
+        "reporting": {
+          "title": "Izvještaji",
+          "description": "Generirajte detaljne izvještaje o potrošnji, troškovima i trendovima zaliha."
+        },
+        "multiLocation": {
+          "title": "Više lokacija",
+          "description": "Upravljajte zalihama za više objekata, restorana ili barova iz jedne platforme."
+        },
+        "alerts": {
+          "title": "Pametna upozorenja",
+          "description": "Primajte obavijesti o kritičnim razinama zaliha prije nego što nestane robe."
+        }
+      }
+    },
+    "cta": {
+      "title": "Spremni za bolju kontrolu zaliha?",
+      "description": "Pridružite se tvrtkama koje već koriste Invento.",
+      "button": "Započni danas"
+    },
+    "footer": {
+      "copyright": "© {year} Invento. Sva prava pridržana."
+    }
+  },
+  "metadata": {
+    "title": "Invento — Pametno upravljanje zalihama",
+    "description": "Moderna platforma za upravljanje zalihama za restorane, hotele, maloprodaju, skladišta i više."
+  },
+  "auth": {
+    "login": {
+      "title": "Prijava"
+    },
+    "register": {
+      "title": "Registracija"
+    },
+    "nav": {
+      "profile": "Profil",
+      "settings": "Postavke",
+      "signOut": "Odjava",
+      "menuLabel": "Korisnički izbornik"
+    }
+  },
+  "onboarding": {
+    "title": "Dobrodošli u Invento",
+    "subtitle": "Kako želite započeti?",
+    "loading": "Postavljanje…",
+    "demo": {
+      "title": "Učitaj demo podatke",
+      "recommended": "Preporučeno",
+      "includes": "Uključuje:",
+      "features": {
+        "products": "120 proizvoda",
+        "suppliers": "15 dobavljača",
+        "warehouses": "3 skladišta",
+        "history": "90 dana povijesti",
+        "transfers": "Transferi i inventure",
+        "orders": "Narudžbenice"
+      },
+      "button": "Učitaj demo podatke"
+    },
+    "empty": {
+      "title": "Započni s praznom bazom",
+      "description": "Za produkcijske instalacije.",
+      "button": "Nastavi s praznom bazom"
+    },
+    "notOwner": {
+      "title": "Postavljanje u tijeku",
+      "description": "Administrator organizacije mora dovršiti početno postavljanje prije korištenja sustava inventara."
+    },
+    "errors": {
+      "demoFailed": "Učitavanje demo podataka nije uspjelo.",
+      "emptyFailed": "Postavljanje nije uspjelo."
+    }
+  },
+  "dashboard": {
+    "title": "Nadzorna ploča",
+    "welcome": "Dobrodošli u Invento",
+    "description": "Pregled operacija zaliha u stvarnom vremenu.",
+    "backToHome": "Natrag na početnu",
+    "search": {
+      "placeholder": "Pretraži proizvode, dobavljače, primke, SKU, barkod...",
+      "products": "Proizvodi",
+      "suppliers": "Dobavljači",
+      "receipts": "Primke",
+      "categories": "Kategorije",
+      "noResults": "Nema rezultata."
+    },
+    "filters": {
+      "dateRange": "Razdoblje",
+      "today": "Danas",
+      "days7": "Zadnjih 7 dana",
+      "days30": "Zadnjih 30 dana",
+      "days90": "Zadnjih 90 dana",
+      "txChart": "Graf transakcija",
+      "warehouse": "Skladište",
+      "category": "Kategorija",
+      "supplier": "Dobavljač",
+      "all": "Svi",
+      "reset": "Poništi filtere"
+    },
+    "kpis": {
+      "inventoryValue": "Vrijednost zaliha",
+      "totalProducts": "Ukupno proizvoda",
+      "activeSuppliers": "Aktivni dobavljači",
+      "totalCategories": "Kategorije",
+      "goodsReceivedToday": "Primljeno danas",
+      "goodsIssuedToday": "Izdano danas",
+      "pendingReceipts": "Primke na čekanju",
+      "lowStock": "Ispod minimuma",
+      "outOfStock": "Nema na zalihi",
+      "valueChange": "Primke ovaj mjesec",
+      "movementsToday": "Kretanja danas",
+      "transfersToday": "Transferi danas",
+      "adjustmentsToday": "Korekcije danas",
+      "openPurchaseOrders": "Otvorene narudžbenice",
+      "ordersWaitingDelivery": "Narudžbe na isporuku",
+      "purchaseOrdersReceivedToday": "Primljeno danas",
+      "purchaseValueThisMonth": "Vrijednost nabave ovaj mjesec"
+    },
+    "charts": {
+      "inventoryByCategory": "Vrijednost zaliha po kategoriji",
+      "receivedVsIssued": "Primljeno vs izdano (30 dana)",
+      "transactions": "Transakcije zaliha",
+      "topUsed": "Top 10 najkorištenijih proizvoda",
+      "topValuable": "Top 10 najvrijednijih proizvoda",
+      "received": "Primljeno",
+      "issued": "Izdano",
+      "in": "Ulaz",
+      "out": "Izlaz",
+      "adjustment": "Korekcija",
+      "empty": "Još nema podataka."
+    },
+    "widgets": {
+      "lowStock": "Proizvodi s niskom zalihom",
+      "latestReceipts": "Zadnje primke robe",
+      "recentTransactions": "Nedavne transakcije",
+      "recentSuppliers": "Nedavni dobavljači",
+      "viewAll": "Pogledaj sve",
+      "restock": "Dopuni",
+      "noLowStock": "Svi proizvodi su iznad minimalne zalihe.",
+      "noReceipts": "Još nema primki.",
+      "noTransactions": "Još nema transakcija.",
+      "noSuppliers": "Još nema dobavljača.",
+      "products": "proizvoda",
+      "noDelivery": "Nema isporuka"
+    },
+    "simplified": {
+      "movementChart": "Kretanje zaliha (30 dana)",
+      "recentActivity": "Nedavne aktivnosti",
+      "purchaseOrdersWaiting": "Narudžbenice na čekanju",
+      "productsBelowMinimum": "Proizvodi ispod minimuma",
+      "chartEmpty": "Nema podataka o kretanju za ovo razdoblje.",
+      "todaysTasks": "Današnji zadaci",
+      "tasksLowStock": "Proizvodi s niskom zaliha",
+      "tasksPendingOrders": "Narudžbenice na čekanju",
+      "tasksOpenCounts": "Otvorena inventura",
+      "tasksPendingReceipts": "Primke na čekanju",
+      "tasksNone": "Nema hitnih zadataka — sve je ažurirano."
+    },
+    "quickActions": {
+      "title": "Brze akcije",
+      "newProduct": "Novi proizvod",
+      "goodsReceipt": "Primka robe",
+      "goodsIssue": "Izdavanje robe",
+      "bulkImport": "Masovni uvoz",
+      "inventoryCount": "Inventura",
+      "newSupplier": "Novi dobavljač"
+    },
+    "alerts": {
+      "lowStock": "Upozorenje niske zalihe",
+      "outOfStock": "Nema na zalihi",
+      "pendingReceipts": "Primke na čekanju",
+      "adjustments": "Korekcije"
+    },
+    "activity": {
+      "title": "Nedavna aktivnost",
+      "empty": "Nema nedavne aktivnosti.",
+      "productCreated": "Proizvod kreiran",
+      "receiptCompleted": "Primka završena",
+      "supplierAdded": "Dobavljač dodan",
+      "adjustment": "Korekcija zaliha",
+      "bulkImport": "Masovni uvoz završen",
+      "goodsIssued": "Roba izdana"
+    },
+    "settings": {
+      "title": "Postavke nadzorne ploče",
+      "description": "Prikaži, sakrij i promijeni redoslijed widgeta. Raspored se sprema u vaš profil.",
+      "save": "Spremi raspored",
+      "cancel": "Odustani",
+      "show": "Prikaži widget",
+      "hide": "Sakrij widget",
+      "moveUp": "Pomakni gore",
+      "moveDown": "Pomakni dolje",
+      "saved": "Raspored spremljen.",
+      "error": "Spremanje nije uspjelo."
+    },
+    "errors": {
+      "loadFailed": "Učitavanje nadzorne ploče nije uspjelo.",
+      "saveFailed": "Spremanje postavki nije uspjelo.",
+      "noOrganizationTitle": "Organizacija nije dodijeljena",
+      "noOrganizationDescription": "Vaš profil nije povezan s organizacijom."
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "description": "Upravljajte podacima o svom profilu.",
+    "placeholder": "Postavke profila bit će dostupne u budućoj fazi."
+  },
+  "settings": {
+    "title": "Postavke",
+    "description": "Konfigurirajte postavke aplikacije.",
+    "placeholder": "Postavke aplikacije.",
+    "comingSoon": "Dodatne opcije konfiguracije za ovaj odjeljak bit će dostupne u budućem ažuriranju.",
+    "nav": {
+      "general": "Općenito",
+      "organization": "Organizacija",
+      "businessProfile": "Poslovni profil",
+      "warehouses": "Skladišta",
+      "categories": "Kategorije",
+      "units": "Jedinice",
+      "taxes": "Porezi (PDV)",
+      "currencies": "Valute",
+      "users": "Korisnici i uloge",
+      "notifications": "Obavijesti",
+      "email": "E-pošta",
+      "appearance": "Izgled",
+      "language": "Jezik",
+      "backup": "Sigurnosna kopija",
+      "demoData": "Demo podaci",
+      "system": "Sustav"
+    },
+    "sections": {
+      "general": {
+        "description": "Zadani jezik, format datuma i postavke aplikacije."
+      },
+      "organization": {
+        "description": "Naziv organizacije, adresa i kontakt podaci."
+      },
+      "warehouses": {
+        "description": "Upravljanje skladištima i zadanim postavkama."
+      },
+      "categories": {
+        "description": "Kategorije proizvoda i pravila klasifikacije."
+      },
+      "units": {
+        "description": "Mjerne jedinice za proizvode i transakcije."
+      },
+      "taxes": {
+        "description": "PDV stope i porezna konfiguracija."
+      },
+      "currencies": {
+        "description": "Zadana valuta i tečajevi."
+      },
+      "users": {
+        "description": "Članovi tima, uloge i dozvole pristupa."
+      },
+      "notifications": {
+        "description": "Postavke upozorenja za događaje inventara."
+      },
+      "email": {
+        "description": "SMTP postavke i predlošci e-pošte."
+      },
+      "appearance": {
+        "description": "Tema, gustoća prikaza i vizualne postavke."
+      },
+      "language": {
+        "description": "Jezik sučelja i regionalno formatiranje."
+      },
+      "backup": {
+        "description": "Izvoz, uvoz i zakazane sigurnosne kopije."
+      },
+      "system": {
+        "description": "Napredne postavke inventara i sustava."
+      }
+    },
+    "users": {
+      "name": "Ime",
+      "email": "E-pošta",
+      "role": "Uloga",
+      "joined": "Pridružen",
+      "empty": "Nema članova tima.",
+      "note": "Članovi tima upravljaju se putem prijave. Kontaktirajte vlasnika za poziv novih korisnika.",
+      "roles": {
+        "owner": "Vlasnik",
+        "manager": "Menadžer",
+        "employee": "Zaposlenik"
+      }
+    },
+    "errors": {
+      "loadFailed": "Učitavanje postavki nije uspjelo.",
+      "saveFailed": "Spremanje postavki nije uspjelo."
+    },
+    "crud": {
+      "add": "Dodaj",
+      "edit": "Uredi",
+      "delete": "Obriši",
+      "name": "Naziv",
+      "description": "Opis",
+      "products": "Proizvodi",
+      "confirmDelete": "Jeste li sigurni da želite obrisati ovu stavku?",
+      "createSuccess": "Stavka kreirana.",
+      "updateSuccess": "Stavka ažurirana.",
+      "deleteSuccess": "Stavka obrisana."
+    },
+    "general": {
+      "defaultLocale": "Zadani jezik",
+      "dateFormat": "Format datuma",
+      "timeFormat": "Format vremena",
+      "timezone": "Vremenska zona",
+      "success": "Opće postavke spremljene."
+    },
+    "organization": {
+      "name": "Naziv tvrtke",
+      "address": "Adresa",
+      "vatId": "OIB",
+      "phone": "Telefon",
+      "email": "E-pošta",
+      "success": "Podaci organizacije spremljeni."
+    },
+    "units": {
+      "abbreviation": "Kratica",
+      "default": "Zadano"
+    },
+    "taxes": {
+      "rate": "Stopa (%)"
+    },
+    "currencies": {
+      "default": "Zadana valuta",
+      "success": "Postavka valute spremljena."
+    },
+    "notifications": {
+      "emailTitle": "E-mail obavijesti",
+      "emailDescription": "Šalji e-mail upozorenja za nisku zalihu i događaje inventara.",
+      "emailSuccess": "Postavka e-mail obavijesti ažurirana."
+    },
+    "appearance": {
+      "theme": "Tema",
+      "light": "Svijetla",
+      "dark": "Tamna",
+      "system": "Sustav"
+    },
+    "language": {
+      "description": "Odaberite jezik sučelja. Promjene se odmah primjenjuju u cijeloj aplikaciji.",
+      "label": "Jezik sučelja",
+      "success": "Jezik ažuriran."
+    },
+    "inventory": {
+      "title": "Inventar",
+      "allowNegativeStock": "Dozvoli negativnu zalihu",
+      "allowNegativeStockDescription": "Kada je uključeno, izdavanja mogu smanjiti zalihu ispod nule.",
+      "allowNegativeStockSuccess": "Postavka inventara ažurirana.",
+      "lowStockAlerts": "Upozorenja niske zalihe",
+      "lowStockAlertsDescription": "Kada je uključeno, osoblje prima obavijesti o proizvodima ispod minimalne zalihe na nadzornoj ploči i u bočnoj traci.",
+      "lowStockAlertsSuccess": "Postavka upozorenja niske zalihe ažurirana."
+    },
+    "businessProfile": {
+      "title": "Poslovni profil",
+      "description": "Odaberite vrstu poslovanja za prilagodbu oznaka i demo podataka.",
+      "typeTitle": "Vrsta poslovanja",
+      "typeDescription": "Odjeli i terminologija prilagođavaju se odabranom poslovnom profilu.",
+      "typeLabel": "Vrsta poslovanja",
+      "success": "Poslovni profil ažuriran.",
+      "error": "Ažuriranje poslovnog profila nije uspjelo."
+    },
+    "demo": {
+      "title": "Demo podaci",
+      "description": "Učitajte ili uklonite primjerke podataka za demonstracije i onboarding.",
+      "loadTitle": "Učitaj demo podatke",
+      "loadDescription": "Popunite aplikaciju realističnim demo podacima uključujući proizvode, dobavljače, transakcije i audit zapis.",
+      "loadButton": "Učitaj demo podatke",
+      "clearTitle": "Obriši demo podatke",
+      "clearDescription": "Obrišite samo demo zapise i vratite čistu instalaciju. Vaši podaci ostaju sačuvani.",
+      "clearButton": "Obriši demo podatke",
+      "resetTitle": "Resetiraj inventar",
+      "resetDescription": "Uklanja sve proizvode, transakcije, narudžbenice, primke, izdavanja, transfere, korekcije i inventure. Organizacija, korisnici i postavke ostaju.",
+      "resetButton": "Resetiraj inventar",
+      "exportTitle": "Izvezi demo podatke",
+      "exportDescription": "Preuzmite JSON sažetak statistike demo podataka za dokumentaciju ili sigurnosnu kopiju.",
+      "exportButton": "Izvezi demo podatke",
+      "importTitle": "Uvezi demo podatke",
+      "importDescription": "Učitajte prethodno izvezeni sažetak demo podataka.",
+      "importButton": "Uvezi demo podatke",
+      "importSuccess": "Demo podaci uspješno uvezeni.",
+      "statisticsTitle": "Statistika demo podataka",
+      "loadedAt": "Učitano",
+      "notLoaded": "Demo podaci još nisu učitani.",
+      "exportSuccess": "Sažetak demo podataka izvezen.",
+      "stats": {
+        "products": "Proizvodi",
+        "suppliers": "Dobavljači",
+        "warehouses": "Skladišta",
+        "transactions": "Transakcije",
+        "purchaseOrders": "Narudžbenice",
+        "goodsReceipts": "Primke",
+        "goodsIssues": "Izdavanja",
+        "stockTransfers": "Transferi",
+        "stockCounts": "Inventure",
+        "adjustments": "Korekcije",
+        "auditLogs": "Dnevnik aktivnosti"
+      },
+      "dangerZone": "Opasna zona",
+      "confirmClearTitle": "Obrisati demo podatke?",
+      "confirmClearDescription": "Uklanja sve demo proizvode, dobavljače, skladišta, transakcije i audit zapise. Korisnički zapisi nisu pogođeni.",
+      "confirmResetTitle": "Resetirati sve podatke inventara?",
+      "confirmResetDescription": "Trajno briše sve zapise inventara za vašu organizaciju. Organizacija i korisnički računi ostaju.",
+      "confirm": "Potvrdi",
+      "loadSuccess": "Demo podaci uspješno učitani.",
+      "clearSuccess": "Demo podaci obrisani.",
+      "resetSuccess": "Podaci inventara resetirani.",
+      "alreadyLoaded": "Demo podaci su već učitani.",
+      "errors": {
+        "loadFailed": "Učitavanje demo podataka nije uspjelo.",
+        "clearFailed": "Brisanje demo podataka nije uspjelo.",
+        "resetFailed": "Reset inventara nije uspio.",
+        "statusFailed": "Provjera demo podataka nije uspjela.",
+        "exportFailed": "Izvoz demo podataka nije uspio.",
+        "importFailed": "Uvoz demo podataka nije uspio."
+      }
+    }
+  },
+  "products": {
+    "title": "Proizvodi",
+    "description": "Upravljajte proizvodima, zalihama i cijenama vaše organizacije.",
+    "addProduct": "Novi proizvod",
+    "bulkImport": {
+      "title": "Masovni uvoz proizvoda",
+      "description": "Uvezite stotine proizvoda iz Excela, CSV-a, lijepljenja ili AI ekstrakcije cjenika.",
+      "backToProducts": "Natrag na proizvode",
+      "downloadTemplate": "Preuzmi Excel predložak",
+      "tabs": {
+        "excel": "Excel",
+        "csv": "CSV",
+        "paste": "Kopiraj i zalijepi",
+        "ai": "AI uvoz"
+      },
+      "uploadTitle": "Povucite datoteku ovdje ili kliknite za odabir",
+      "uploadHintExcel": "Podržava .xlsx i .xls datoteke",
+      "uploadHintCsv": "Podržava .csv datoteke",
+      "uploadHintAi": "Učitajte cjenik, katalog ili račun dobavljača (PDF, slika ili Excel)",
+      "pasteLabel": "Zalijepite podatke iz Excela",
+      "pasteHint": "Kopirajte retke iz Excela uključujući zaglavlja. Tab-separirane vrijednosti se automatski prepoznaju.",
+      "pastePlaceholder": "Naziv proizvoda\tSKU\tBarkod\tKategorija\t...",
+      "parsePaste": "Obradi podatke",
+      "defaultsTitle": "Zadane vrijednosti",
+      "defaultCategory": "Zadana kategorija",
+      "defaultLocation": "Zadana skladišna lokacija",
+      "selectPlaceholder": "Odaberi...",
+      "parsing": "Obrada datoteke...",
+      "aiExtracting": "AI ekstrahira proizvode...",
+      "previewTitle": "Pregled uvoza",
+      "previewDescription": "Pregledajte i ispravite greške prije uvoza. Vrijednosti možete uređivati izravno u tablici.",
+      "revalidate": "Ponovno provjeri",
+      "tabsPreview": {
+        "all": "Svi retci",
+        "new": "Novi proizvodi",
+        "existing": "Postojeći",
+        "update": "Za ažuriranje",
+        "invalid": "Nevaljani"
+      },
+      "counts": {
+        "new": "Novi",
+        "existing": "Postojeći",
+        "update": "Za ažuriranje",
+        "invalid": "Nevaljani"
+      },
+      "importMode": "Način uvoza",
+      "modes": {
+        "CREATE_ONLY": "Kreiraj samo nove proizvode",
+        "UPDATE_EXISTING": "Ažuriraj postojeće proizvode",
+        "MERGE_DUPLICATES": "Spoji duplikate",
+        "SKIP_DUPLICATES": "Preskoči duplikate"
+      },
+      "confirmImport": "Pokreni uvoz",
+      "importing": "Uvoz proizvoda...",
+      "progress": "Grupa {current} od {total}",
+      "summaryTitle": "Uvoz završen",
+      "summaryDescription": "Masovni uvoz je završen.",
+      "summary": {
+        "created": "Kreirano proizvoda",
+        "updated": "Ažurirano proizvoda",
+        "failed": "Greške",
+        "skipped": "Preskočeni duplikati",
+        "total": "Ukupno obrađenih redaka"
+      },
+      "viewProducts": "Pogledaj proizvode",
+      "importAnother": "Uvezi drugu datoteku",
+      "row": "Red",
+      "name": "Naziv",
+      "sku": "SKU",
+      "barcode": "Barkod",
+      "category": "Kategorija",
+      "supplier": "Dobavljač",
+      "location": "Lokacija",
+      "unit": "Jedinica",
+      "purchasePrice": "Nabavna",
+      "sellingPrice": "Prodajna",
+      "stock": "Zaliha",
+      "status": "Status",
+      "valid": "Valjano",
+      "invalid": "Nevaljano",
+      "existingMatch": "Postojeći: {name}",
+      "errors": {
+        "missingName": "Naziv je obavezan",
+        "missingUnit": "Jedinica je obavezna",
+        "missingPurchasePrice": "Nabavna cijena je obavezna",
+        "missingSellingPrice": "Prodajna cijena je obavezna",
+        "negativePurchasePrice": "Nabavna cijena ne može biti negativna",
+        "negativeSellingPrice": "Prodajna cijena ne može biti negativna",
+        "negativeStock": "Zaliha ne može biti negativna",
+        "negativeMinimumStock": "Minimalna zaliha ne može biti negativna",
+        "missingCategory": "Kategorija je obavezna",
+        "missingLocation": "Skladišna lokacija je obavezna",
+        "invalidCategory": "Kategorija nije pronađena",
+        "invalidSupplier": "Dobavljač nije pronađen",
+        "invalidLocation": "Skladišna lokacija nije pronađena",
+        "duplicateSkuInFile": "Duplikat SKU-a u datoteci",
+        "duplicateBarcodeInFile": "Duplikat barkoda u datoteci",
+        "duplicateSkuInDb": "SKU već postoji",
+        "duplicateBarcodeInDb": "Barkod već postoji",
+        "generic": "Nešto je pošlo po krivu. Pokušajte ponovno.",
+        "noFile": "Odaberite datoteku.",
+        "emptyFile": "U datoteci nema redaka proizvoda.",
+        "parseFailed": "Obrada datoteke nije uspjela.",
+        "aiFailed": "AI ekstrakcija nije uspjela. Provjerite API ključ.",
+        "noProductsFound": "U dokumentu nisu pronađeni proizvodi.",
+        "importFailed": "Uvoz nije uspio.",
+        "missingDefaults": "Odaberite zadanu kategoriju i skladišnu lokaciju."
+      }
+    },
+    "editProduct": "Uredi",
+    "backToList": "Natrag na proizvode",
+    "backToDetail": "Natrag na detalje",
+    "backToDashboard": "Natrag na nadzornu ploču",
+    "empty": "Nema proizvoda. Dodajte prvi proizvod za početak.",
+    "resultsCount": "{count} proizvoda",
+    "filters": {
+      "searchPlaceholder": "Pretraži po nazivu, SKU ili barkodu...",
+      "categoryAll": "Sve kategorije",
+      "categoryLabel": "Kategorija",
+      "supplierAll": "Svi dobavljači",
+      "supplierLabel": "Dobavljač",
+      "sortLabel": "Sortiraj",
+      "sortName": "Naziv",
+      "sortStock": "Stanje zaliha",
+      "sortCreated": "Datum kreiranja",
+      "orderAsc": "Uzlazno",
+      "orderDesc": "Silazno",
+      "reset": "Poništi",
+      "apply": "Primijeni"
+    },
+    "table": {
+      "name": "Naziv",
+      "sku": "SKU",
+      "category": "Kategorija",
+      "supplier": "Dobavljač",
+      "stock": "Zaliha",
+      "unit": "Jedinica",
+      "purchasePrice": "Nabavna cijena",
+      "sellingPrice": "Prodajna cijena",
+      "location": "Lokacija",
+      "actions": "Akcije",
+      "view": "Pregled",
+      "edit": "Uredi",
+      "lowStock": "Niska zaliha",
+      "noSku": "—"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "create": {
+      "title": "Novi proizvod",
+      "description": "Dodajte novi proizvod u inventar.",
+      "missingDependencies": "Prije dodavanja proizvoda potrebno je kreirati barem jednu kategoriju i lokaciju skladištenja."
+    },
+    "edit": {
+      "title": "Uredi proizvod",
+      "titleWithName": "Uredi {name}",
+      "description": "Ažurirajte podatke o proizvodu."
+    },
+    "detail": {
+      "title": "Detalji proizvoda",
+      "description": "Pregled svih podataka o proizvodu.",
+      "overview": "Pregled",
+      "lastPurchasePrice": "Zadnja nabavna cijena",
+      "lastSupplier": "Zadnji dobavljač",
+      "lastPurchaseDate": "Datum zadnje nabave"
+    },
+    "form": {
+      "name": "Naziv",
+      "sku": "SKU",
+      "barcode": "Barkod",
+      "category": "Kategorija",
+      "supplier": "Dobavljač",
+      "supplierNone": "Bez dobavljača",
+      "location": "Lokacija skladištenja",
+      "unit": "Jedinica mjere",
+      "purchasePrice": "Nabavna cijena (€)",
+      "sellingPrice": "Prodajna cijena (€)",
+      "minimumStock": "Minimalna zaliha",
+      "reorderQuantity": "Količina za narudžbu",
+      "preferredSupplier": "Preferirani dobavljač",
+      "currentStock": "Trenutna zaliha",
+      "submitCreate": "Kreiraj proizvod",
+      "submitUpdate": "Spremi promjene",
+      "cancel": "Odustani",
+      "sectionBasic": "Osnovni podaci",
+      "sectionPricing": "Cijene",
+      "sectionStock": "Zalihe",
+      "selectPlaceholder": "Odaberite...",
+      "successCreate": "Proizvod je uspješno kreiran.",
+      "successUpdate": "Proizvod je uspješno ažuriran.",
+      "errorGeneric": "Došlo je do greške. Pokušajte ponovno."
+    },
+    "delete": {
+      "title": "Obriši proizvod",
+      "description": "Jeste li sigurni da želite obrisati proizvod \"{name}\"? Ova radnja se ne može poništiti.",
+      "confirm": "Obriši",
+      "cancel": "Odustani",
+      "success": "Proizvod je uspješno obrisan.",
+      "error": "Brisanje proizvoda nije uspjelo."
+    },
+    "validation": {
+      "nameRequired": "Naziv proizvoda je obavezan.",
+      "nameMax": "Naziv može imati najviše 255 znakova.",
+      "skuMax": "SKU može imati najviše 100 znakova.",
+      "skuUnique": "SKU već postoji u vašoj organizaciji.",
+      "barcodeMax": "Barkod može imati najviše 100 znakova.",
+      "barcodeUnique": "Barkod već postoji u vašoj organizaciji.",
+      "unitRequired": "Jedinica mjere je obavezna.",
+      "unitMax": "Jedinica može imati najviše 50 znakova.",
+      "priceInvalid": "Unesite ispravnu cijenu.",
+      "priceNegative": "Cijena ne može biti negativna.",
+      "stockInvalid": "Unesite ispravnu količinu zaliha.",
+      "stockNegative": "Zaliha ne može biti negativna.",
+      "supplierRequired": "Dobavljač je obavezan."
+    },
+    "errors": {
+      "loadFailed": "Učitavanje proizvoda nije uspjelo.",
+      "createFailed": "Kreiranje proizvoda nije uspjelo.",
+      "updateFailed": "Ažuriranje proizvoda nije uspjelo.",
+      "deleteFailed": "Brisanje proizvoda nije uspjelo.",
+      "notFound": "Proizvod nije pronađen.",
+      "validationFailed": "Provjerite unesene podatke.",
+      "invalidRelations": "Odabrana kategorija, dobavljač ili lokacija nisu valjani.",
+      "noOrganizationTitle": "Organizacija nije dodijeljena",
+      "noOrganizationDescription": "Vaš korisnički profil nije povezan s organizacijom. Obratite se administratoru."
+    }
+  },
+  "suppliers": {
+    "title": "Dobavljači",
+    "description": "Upravljajte dobavljačima, kontaktima i uvjetima plaćanja.",
+    "addSupplier": "Novi dobavljač",
+    "backToList": "Natrag na dobavljače",
+    "backToDetail": "Natrag na profil",
+    "empty": "Nema dobavljača. Dodajte prvog dobavljača.",
+    "resultsCount": "{count} dobavljača",
+    "filters": {
+      "searchPlaceholder": "Pretraži po nazivu, kontaktu, OIB-u, gradu...",
+      "statusLabel": "Status",
+      "statusAll": "Svi",
+      "statusActive": "Aktivan",
+      "statusInactive": "Neaktivan",
+      "countryLabel": "Država",
+      "countryAll": "Sve države",
+      "currencyLabel": "Valuta",
+      "currencyAll": "Sve valute",
+      "sortLabel": "Sortiraj",
+      "sortName": "Naziv",
+      "sortCity": "Grad",
+      "sortCountry": "Država",
+      "sortCreated": "Datum kreiranja",
+      "orderAsc": "Uzlazno",
+      "orderDesc": "Silazno",
+      "reset": "Poništi",
+      "apply": "Primijeni"
+    },
+    "table": {
+      "company": "Tvrtka",
+      "contact": "Kontakt",
+      "location": "Lokacija",
+      "products": "Proizvodi",
+      "status": "Status",
+      "actions": "Akcije",
+      "view": "Pregled",
+      "edit": "Uredi"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "create": {
+      "title": "Novi dobavljač",
+      "description": "Dodajte novog dobavljača u sustav."
+    },
+    "edit": {
+      "title": "Uredi dobavljača",
+      "titleWithName": "Uredi {name}",
+      "description": "Ažurirajte podatke o dobavljaču."
+    },
+    "detail": {
+      "title": "Profil dobavljača",
+      "overview": "Pregled",
+      "contact": "Kontakt informacije",
+      "products": "Proizvodi",
+      "receipts": "Povijest primki",
+      "totalPurchases": "Ukupna nabava",
+      "lastPurchase": "Zadnja nabava",
+      "inventoryValue": "Vrijednost inventara",
+      "productCount": "Broj proizvoda",
+      "receiptCount": "Broj primki",
+      "noProducts": "Nema povezanih proizvoda.",
+      "noReceipts": "Nema primki robe.",
+      "viewProduct": "Pregled proizvoda",
+      "viewReceipt": "Pregled primke",
+      "purchaseOrders": "Narudžbenice",
+      "openPurchaseOrders": "Otvorene narudžbenice",
+      "totalPurchaseOrders": "Ukupno narudžbi",
+      "totalPurchasedValue": "Ukupna vrijednost nabave",
+      "lastOrderDate": "Datum zadnje narudžbe",
+      "viewPurchaseOrders": "Pregled narudžbenica"
+    },
+    "form": {
+      "sectionBasic": "Osnovni podaci",
+      "sectionContact": "Kontakt",
+      "sectionAddress": "Adresa",
+      "sectionCommercial": "Komercijalni uvjeti",
+      "companyName": "Naziv tvrtke",
+      "logo": "Logo",
+      "logoHint": "JPG, PNG ili WebP — max 2 MB",
+      "contactName": "Kontakt osoba",
+      "email": "Email",
+      "phone": "Telefon",
+      "mobile": "Mobitel",
+      "website": "Web stranica",
+      "vatNumber": "OIB / PDV broj",
+      "address": "Adresa",
+      "city": "Grad",
+      "postalCode": "Poštanski broj",
+      "country": "Država",
+      "paymentTerms": "Uvjeti plaćanja",
+      "currency": "Valuta",
+      "notes": "Napomene",
+      "isActive": "Aktivan dobavljač",
+      "submitCreate": "Kreiraj dobavljača",
+      "submitUpdate": "Spremi promjene",
+      "successCreate": "Dobavljač je uspješno kreiran.",
+      "successUpdate": "Dobavljač je uspješno ažuriran."
+    },
+    "delete": {
+      "title": "Obriši dobavljača",
+      "description": "Jeste li sigurni da želite obrisati dobavljača \"{name}\"? Dobavljač će biti deaktiviran (soft delete).",
+      "confirm": "Obriši",
+      "success": "Dobavljač je uspješno obrisan.",
+      "error": "Brisanje dobavljača nije uspjelo."
+    },
+    "validation": {
+      "companyNameRequired": "Naziv tvrtke je obavezan.",
+      "companyNameMax": "Naziv može imati najviše 255 znakova.",
+      "emailInvalid": "Unesite ispravnu email adresu.",
+      "websiteInvalid": "Unesite ispravnu URL adresu.",
+      "currencyRequired": "Valuta je obavezna.",
+      "currencyMax": "Valuta može imati najviše 3 znaka."
+    },
+    "errors": {
+      "loadFailed": "Učitavanje dobavljača nije uspjelo.",
+      "createFailed": "Kreiranje dobavljača nije uspjelo.",
+      "updateFailed": "Ažuriranje dobavljača nije uspjelo.",
+      "deleteFailed": "Brisanje dobavljača nije uspjelo.",
+      "notFound": "Dobavljač nije pronađen.",
+      "validationFailed": "Provjerite unesene podatke.",
+      "noFile": "Odaberite datoteku.",
+      "invalidFileType": "Nepodržani format slike.",
+      "uploadFailed": "Upload logotipa nije uspio.",
+      "storageNotConfigured": "Supabase Storage nije konfiguriran."
+    }
+  },
+  "goodsReceipt": {
+    "title": "Primka robe",
+    "description": "Evidentirajte ulaz robe u skladište — ručno, iz računa ili Excel datoteke.",
+    "newReceipt": "Nova primka",
+    "importInvoice": "Import računa (AI)",
+    "importExcel": "Import Excel",
+    "export": "Export",
+    "exportSuccess": "Export je uspješno preuzet.",
+    "backToList": "Natrag na primke",
+    "empty": "Nema primki robe. Kreirajte prvu primku.",
+    "resultsCount": "{count} primki",
+    "stats": {
+      "todaysReceipts": "Današnje primke",
+      "totalValueToday": "Ukupna vrijednost danas",
+      "pendingReceipts": "Primke na čekanju",
+      "productsReceived": "Primljeno proizvoda"
+    },
+    "filters": {
+      "title": "Filteri",
+      "searchPlaceholder": "Pretraži po broju primke, računa ili dobavljaču...",
+      "statusLabel": "Status",
+      "statusAll": "Svi statusi",
+      "statusDraft": "Nacrt",
+      "statusPending": "Na čekanju",
+      "statusCompleted": "Završeno",
+      "statusCancelled": "Otkazano",
+      "sourceLabel": "Izvor",
+      "sourceAll": "Svi izvori",
+      "sourceManual": "Ručno",
+      "sourceAi": "AI račun",
+      "sourceExcel": "Excel",
+      "supplierLabel": "Dobavljač",
+      "supplierAll": "Svi dobavljači",
+      "dateFrom": "Od datuma",
+      "dateTo": "Do datuma",
+      "apply": "Primijeni",
+      "reset": "Poništi"
+    },
+    "table": {
+      "receiptNumber": "Broj primke",
+      "status": "Status",
+      "source": "Izvor",
+      "items": "Stavke",
+      "total": "Ukupno",
+      "actions": "Akcije",
+      "view": "Pregled"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "create": {
+      "title": "Nova primka robe",
+      "description": "Unesite podatke o primci i proizvodima.",
+      "missingDependencies": "Prije kreiranja primke potrebni su proizvodi i lokacija skladištenja."
+    },
+    "detail": {
+      "title": "Detalji primke"
+    },
+    "form": {
+      "sectionHeader": "Podaci o primci",
+      "sectionProducts": "Proizvodi",
+      "sectionTotals": "Ukupno",
+      "supplier": "Dobavljač",
+      "supplierNone": "Bez dobavljača",
+      "invoiceNumber": "Broj računa",
+      "invoiceDate": "Datum računa",
+      "deliveryDate": "Datum isporuke",
+      "location": "Lokacija skladištenja",
+      "notes": "Napomene",
+      "product": "Proizvod",
+      "quantity": "Količina",
+      "unit": "Jedinica",
+      "purchasePrice": "Nabavna cijena (€)",
+      "vat": "PDV (%)",
+      "discount": "Popust (€)",
+      "total": "Ukupno",
+      "addProduct": "Dodaj proizvod",
+      "removeRow": "Ukloni red",
+      "subtotal": "Međuzbroj",
+      "vatTotal": "PDV",
+      "grandTotal": "Ukupno za platiti",
+      "saveDraft": "Spremi nacrt",
+      "complete": "Završi primku",
+      "selectPlaceholder": "Odaberite...",
+      "successCreate": "Primka je uspješno kreirana i zalihe su ažurirane.",
+      "successDraft": "Nacrt primke je spremljen."
+    },
+    "delete": {
+      "confirm": "Obriši",
+      "success": "Primka je obrisana."
+    },
+    "validation": {
+      "locationRequired": "Lokacija skladištenja je obavezna.",
+      "itemsRequired": "Dodajte barem jedan proizvod.",
+      "productRequired": "Proizvod je obavezan.",
+      "quantityInvalid": "Unesite ispravnu količinu.",
+      "quantityPositive": "Količina mora biti veća od nule.",
+      "priceInvalid": "Unesite ispravnu cijenu.",
+      "priceNegative": "Cijena ne može biti negativna.",
+      "unitRequired": "Jedinica mjere je obavezna.",
+      "vatInvalid": "Unesite ispravan PDV.",
+      "discountInvalid": "Unesite ispravan popust."
+    },
+    "import": {
+      "invoiceTitle": "Import računa pomoću AI",
+      "invoiceDescription": "Učitajte PDF ili sliku računa. AI će automatski izvući podatke.",
+      "excelTitle": "Import iz Excel datoteke",
+      "excelDescription": "Masovni uvoz proizvoda iz Excel predloška.",
+      "uploadTitle": "Povucite datoteku ovdje ili kliknite za odabir",
+      "uploadHint": "PDF, JPG, PNG, HEIC — do 10 MB",
+      "excelUploadHint": "Povucite .xlsx datoteku ili kliknite za odabir",
+      "downloadTemplate": "Preuzmi predložak",
+      "extracting": "AI analizira račun...",
+      "parsing": "Obrada Excel datoteke...",
+      "previewTitle": "Pregled prije uvoza",
+      "createSupplier": "Kreiraj novog dobavljača",
+      "match": "Podudaranje",
+      "action": "Akcija",
+      "actionAuto": "Automatski",
+      "actionConfirm": "Potvrdi",
+      "actionCreate": "Kreiraj proizvod",
+      "actionSkip": "Preskoči",
+      "actionMap": "Mapiraj",
+      "mapToProduct": "Mapiraj na proizvod",
+      "confidenceHigh": "Visoko",
+      "confidenceMedium": "Srednje",
+      "confidenceLow": "Nisko",
+      "confidenceNone": "Nema",
+      "confirm": "Potvrdi uvoz",
+      "success": "Primka je uspješno kreirana.",
+      "noFile": "Odaberite datoteku.",
+      "invalidFileType": "Nepodržani format datoteke.",
+      "aiNotConfigured": "OpenAI API ključ nije konfiguriran.",
+      "extractFailed": "Ekstrakcija računa nije uspjela.",
+      "excelFailed": "Obrada Excel datoteke nije uspjela.",
+      "row": "Red",
+      "status": "Status",
+      "valid": "Ispravno",
+      "error": "Greška",
+      "warning": "Upozorenje",
+      "validRows": "Ispravni redovi",
+      "errorRows": "Redovi s greškama",
+      "warningRows": "Novi proizvodi",
+      "willCreate": "Novi proizvodi bit će automatski kreirani tijekom uvoza.",
+      "importErrorsTitle": "Uvoz nije moguće dovršiti",
+      "errors": {
+        "missingName": "Nedostaje naziv",
+        "missingQuantity": "Nedostaje količina",
+        "negativeQuantity": "Količina mora biti pozitivna",
+        "missingPrice": "Nedostaje cijena",
+        "negativePrice": "Cijena ne može biti negativna",
+        "duplicateSku": "Duplikat SKU",
+        "productNotFound": "Proizvod nije pronađen — bit će kreiran",
+        "locationRequired": "Skladište je obavezno.",
+        "categoryRequired": "Nema konfigurirane kategorije proizvoda. Prvo kreirajte kategoriju u Postavkama.",
+        "noValidRows": "Nema ispravnih redova za uvoz.",
+        "warehouseNotFound": "Skladište nije pronađeno (ID: {id}).",
+        "supplierNotFound": "Dobavljač nije pronađen (ID: {id}).",
+        "supplierRequired": "Dobavljač je obavezan.",
+        "invoiceNumberRequired": "Broj računa je obavezan.",
+        "invoiceDateRequired": "Datum računa je obavezan.",
+        "deliveryDateRequired": "Datum isporuke je obavezan.",
+        "rowField": "Red {row}: {field}"
+      }
+    },
+    "errors": {
+      "loadFailed": "Učitavanje primki nije uspjelo.",
+      "createFailed": "Kreiranje primke nije uspjelo.",
+      "completeFailed": "Završavanje primke nije uspjelo.",
+      "deleteFailed": "Brisanje primke nije uspjelo.",
+      "exportFailed": "Export nije uspio.",
+      "notFound": "Primka nije pronađena.",
+      "validationFailed": "Provjerite unesene podatke."
+    }
+  },
+  "goodsIssue": {
+    "title": "Izdavanje robe",
+    "description": "Izdajte proizvode iz inventara odjelima i lokacijama.",
+    "newIssue": "Novo izdavanje",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Export je uspješno završen.",
+    "backToList": "Natrag na izdavanja",
+    "empty": "Još nema izdavanja. Kreirajte prvo izdavanje.",
+    "resultsCount": "{count} izdavanja",
+    "stats": {
+      "todaysIssues": "Današnja izdavanja",
+      "totalValueToday": "Ukupna vrijednost danas",
+      "pendingIssues": "Na čekanju",
+      "productsIssued": "Izdani proizvodi"
+    },
+    "departmentStats": {
+      "title": "Potrošnja po odjelima",
+      "period": "Zadnjih 30 dana (završena izdavanja)"
+    },
+    "departments": {
+      "kitchen": "Kuhinja",
+      "restaurant": "Restoran",
+      "bar": "Bar",
+      "housekeeping": "Housekeeping",
+      "spa": "Spa",
+      "maintenance": "Održavanje"
+    },
+    "filters": {
+      "title": "Filteri",
+      "searchPlaceholder": "Pretraži po broju, zaposleniku ili bilješkama...",
+      "statusLabel": "Status",
+      "statusAll": "Svi statusi",
+      "statusDraft": "Nacrt",
+      "statusPending": "Na čekanju",
+      "statusCompleted": "Završeno",
+      "statusCancelled": "Otkazano",
+      "departmentLabel": "Odjel",
+      "departmentAll": "Svi odjeli",
+      "dateFrom": "Od datuma",
+      "dateTo": "Do datuma",
+      "reset": "Resetiraj"
+    },
+    "table": {
+      "issueNumber": "Broj izdavanja",
+      "department": "Odjel",
+      "employee": "Zaposlenik",
+      "status": "Status",
+      "items": "Stavke",
+      "total": "Ukupno",
+      "issueDate": "Datum",
+      "actions": "Akcije",
+      "view": "Pregled"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "create": {
+      "title": "Novo izdavanje robe",
+      "description": "Odaberite odjel, dodajte proizvode i izdajte iz zaliha.",
+      "missingProducts": "Dodajte proizvode prije kreiranja izdavanja."
+    },
+    "detail": {
+      "title": "Detalji izdavanja",
+      "stockBefore": "Zaliha prije"
+    },
+    "form": {
+      "sectionHeader": "Detalji izdavanja",
+      "sectionProducts": "Proizvodi",
+      "sectionTotals": "Ukupno",
+      "issueNumber": "Broj izdavanja",
+      "issueNumberAuto": "Automatski generiran pri spremanju",
+      "department": "Odjel",
+      "employee": "Zaposlenik",
+      "issueDate": "Datum izdavanja",
+      "notes": "Bilješke",
+      "product": "Proizvod",
+      "searchProduct": "Pretraži po nazivu, SKU ili skeniraj barkod...",
+      "barcodeHint": "Spreman za barkod skener",
+      "quantity": "Količina",
+      "currentStock": "Trenutna zaliha",
+      "unit": "Jedinica",
+      "costPrice": "Nabavna cijena (€)",
+      "total": "Ukupno",
+      "addProduct": "Dodaj proizvod",
+      "removeRow": "Ukloni red",
+      "grandTotal": "Ukupno",
+      "saveDraft": "Spremi nacrt",
+      "complete": "Završi izdavanje",
+      "selectPlaceholder": "Odaberi...",
+      "successCreate": "Izdavanje završeno i zaliha ažurirana.",
+      "successDraft": "Nacrt spremljen.",
+      "lowStockWarning": "Niska zaliha nakon izdavanja",
+      "belowMinimumWarning": "Dosegne minimalnu zalihu",
+      "keyboardHint": "Savjet: F2 za pretragu · Ctrl+Enter za završetak"
+    },
+    "delete": {
+      "confirm": "Obriši",
+      "success": "Izdavanje obrisano."
+    },
+    "history": {
+      "title": "Povijest inventara",
+      "date": "Datum",
+      "type": "Tip",
+      "reference": "Referenca",
+      "quantity": "Količina",
+      "balance": "Saldo",
+      "receipts": "Primke",
+      "issues": "Izdavanja",
+      "currentStock": "Trenutna zaliha",
+      "typeReceipt": "Primka",
+      "typeIssue": "Izdavanje",
+      "typeAdjustment": "Korekcija",
+      "directionIn": "Ulaz",
+      "directionOut": "Izlaz"
+    },
+    "validation": {
+      "departmentRequired": "Odjel je obavezan.",
+      "employeeRequired": "Ime zaposlenika je obavezno.",
+      "employeeMax": "Ime zaposlenika je predugačko.",
+      "issueDateRequired": "Datum izdavanja je obavezan.",
+      "issueDateInvalid": "Unesite ispravan datum.",
+      "itemsRequired": "Dodajte barem jedan proizvod.",
+      "productRequired": "Proizvod je obavezan.",
+      "quantityInvalid": "Unesite ispravnu količinu.",
+      "quantityPositive": "Količina mora biti veća od nule.",
+      "quantityExceedsStock": "Količina premašuje dostupnu zalihu.",
+      "costPriceInvalid": "Unesite ispravnu nabavnu cijenu.",
+      "costPriceNegative": "Nabavna cijena ne može biti negativna.",
+      "unitRequired": "Jedinica je obavezna."
+    },
+    "errors": {
+      "loadFailed": "Učitavanje izdavanja nije uspjelo.",
+      "createFailed": "Kreiranje izdavanja nije uspjelo.",
+      "completeFailed": "Završavanje izdavanja nije uspjelo.",
+      "deleteFailed": "Brisanje izdavanja nije uspjelo.",
+      "exportFailed": "Export nije uspio.",
+      "notFound": "Izdavanje nije pronađeno.",
+      "validationFailed": "Provjerite unesene podatke.",
+      "settingsFailed": "Ažuriranje postavki nije uspjelo."
+    }
+  },
+  "stockCount": {
+    "title": "Inventura",
+    "description": "Fizička inventura zaliha po skladištima.",
+    "newCount": "Nova inventura",
+    "backToList": "Natrag na inventure",
+    "empty": "Još nema inventura.",
+    "resultsCount": "{count} inventura",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Export završen.",
+    "stats": {
+      "activeCounts": "Aktivne inventure",
+      "completedToday": "Završeno danas",
+      "totalVarianceToday": "Varijanca danas"
+    },
+    "filters": {
+      "title": "Filteri",
+      "searchPlaceholder": "Pretraži inventure...",
+      "statusLabel": "Status",
+      "statusAll": "Svi",
+      "statusDraft": "Nacrt",
+      "statusInProgress": "U tijeku",
+      "statusCompleted": "Završeno",
+      "locationLabel": "Skladište",
+      "locationAll": "Sva skladišta",
+      "dateFrom": "Od",
+      "dateTo": "Do",
+      "reset": "Resetiraj"
+    },
+    "table": {
+      "countNumber": "Broj inventure",
+      "location": "Skladište",
+      "employee": "Zaposlenik",
+      "status": "Status",
+      "items": "Stavke",
+      "variance": "Varijanca",
+      "createdAt": "Datum",
+      "actions": "Akcije",
+      "view": "Pregled"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "create": {
+      "title": "Nova inventura",
+      "description": "Inventirajte proizvode u skladištu.",
+      "missingLocations": "Prvo dodajte skladište."
+    },
+    "edit": {
+      "title": "Uredi inventuru"
+    },
+    "edit": {
+      "title": "Uredi inventuru"
+    },
+    "detail": {
+      "title": "Detalji inventure",
+      "complete": "Završi inventuru",
+      "signature": "Potpis zaposlenika",
+      "signatureRequired": "Potpis je obavezan",
+      "exportPdf": "Export PDF",
+      "totalVariance": "Ukupna varijanca"
+    },
+    "form": {
+      "sectionHeader": "Detalji inventure",
+      "sectionProducts": "Proizvodi",
+      "location": "Skladište",
+      "employee": "Zaposlenik",
+      "notes": "Bilješke",
+      "product": "Proizvod",
+      "searchProduct": "Pretraži ili skeniraj barkod...",
+      "barcodeHint": "Barkod spreman",
+      "expected": "Očekivano",
+      "counted": "Inventirano",
+      "difference": "Razlika",
+      "variance": "Vrijednost varijance",
+      "expectedQuantity": "Očekivano",
+      "countedQuantity": "Inventirano",
+      "varianceValue": "Vrijednost varijance",
+      "unit": "Jedinica",
+      "addProduct": "Dodaj proizvod",
+      "removeRow": "Ukloni",
+      "saveDraft": "Spremi nacrt",
+      "saveInProgress": "Spremanje...",
+      "startCount": "Započni inventuru",
+      "complete": "Završi",
+      "selectPlaceholder": "Odaberi...",
+      "signature": "Potpis zaposlenika",
+      "signatureHint": "Potpišite prije završetka inventure",
+      "successCreate": "Inventura završena.",
+      "successDraft": "Nacrt spremljen.",
+      "loadProducts": "Učitaj proizvode skladišta",
+      "loadLocationProducts": "Učitaj proizvode skladišta",
+      "noProducts": "Nema proizvoda u ovom skladištu",
+      "scanBarcode": "Skeniraj barkod",
+      "scanPlaceholder": "Skenirajte ili upišite barkod...",
+      "unknownBarcode": "Nepoznat barkod",
+      "sku": "SKU",
+      "barcode": "Barkod",
+      "statsProductsCounted": "Inventirani proizvodi",
+      "statsTotalUnits": "Ukupno inventirano",
+      "statsWithDifferences": "Proizvodi s razlikama",
+      "statsCompletion": "Završetak",
+      "filterShow": "Prikaži",
+      "filterAll": "Sve",
+      "filterNotCounted": "Neinventirano",
+      "filterDifferencesOnly": "Samo razlike",
+      "filterEmpty": "Nema proizvoda za ovaj filter."
+    },
+    "delete": {
+      "confirm": "Obriši",
+      "success": "Inventura obrisana."
+    },
+    "validation": {
+      "locationRequired": "Skladište je obavezno.",
+      "employeeRequired": "Zaposlenik je obavezan.",
+      "itemsRequired": "Dodajte proizvode.",
+      "countedRequired": "Inventirana količina je obavezna za završetak."
+    },
+    "errors": {
+      "loadFailed": "Učitavanje nije uspjelo.",
+      "createFailed": "Kreiranje nije uspjelo.",
+      "completeFailed": "Završetak nije uspio.",
+      "deleteFailed": "Brisanje nije uspjelo.",
+      "exportFailed": "Export nije uspio.",
+      "updateFailed": "Ažuriranje nije uspjelo.",
+      "notFound": "Nije pronađeno.",
+      "validationFailed": "Provjerite unesene podatke."
+    }
+  },
+  "stockTransfer": {
+    "title": "Transferi zaliha",
+    "description": "Premještanje zaliha između skladišta.",
+    "newTransfer": "Novi transfer",
+    "backToList": "Natrag na transfere",
+    "empty": "Još nema transfera.",
+    "resultsCount": "{count} transfera",
+    "stats": {
+      "pendingTransfers": "Na čekanju",
+      "sentToday": "Poslano danas",
+      "receivedToday": "Primljeno danas"
+    },
+    "filters": {
+      "title": "Filteri",
+      "searchPlaceholder": "Pretraži transfere...",
+      "statusLabel": "Status",
+      "statusAll": "Svi",
+      "statusDraft": "Nacrt",
+      "statusSent": "Poslano",
+      "statusReceived": "Primljeno",
+      "statusCancelled": "Otkazano",
+      "reset": "Resetiraj"
+    },
+    "table": {
+      "transferNumber": "Broj transfera",
+      "source": "Izvor",
+      "destination": "Odredište",
+      "status": "Status",
+      "items": "Stavke",
+      "createdAt": "Datum",
+      "actions": "Akcije",
+      "view": "Pregled"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "create": {
+      "title": "Novi transfer",
+      "description": "Premjestite proizvode između skladišta.",
+      "missingLocations": "Prvo dodajte skladišta."
+    },
+    "detail": {
+      "title": "Detalji transfera",
+      "send": "Označi poslano",
+      "receive": "Primi",
+      "cancel": "Otkaži",
+      "sendSuccess": "Transfer poslan.",
+      "receiveSuccess": "Transfer primljen.",
+      "cancelSuccess": "Transfer otkazan.",
+      "sentAt": "Poslano",
+      "receivedAt": "Primljeno"
+    },
+    "form": {
+      "sectionHeader": "Detalji transfera",
+      "sectionProducts": "Proizvodi",
+      "source": "Izvorno skladište",
+      "destination": "Odredišno skladište",
+      "notes": "Bilješke",
+      "product": "Proizvod",
+      "searchProduct": "Pretraži ili skeniraj...",
+      "barcodeHint": "Barkod spreman",
+      "quantity": "Količina",
+      "currentStock": "Zaliha",
+      "unit": "Jedinica",
+      "addProduct": "Dodaj proizvod",
+      "removeRow": "Ukloni",
+      "saveDraft": "Spremi nacrt",
+      "send": "Pošalji transfer",
+      "selectPlaceholder": "Odaberi...",
+      "successCreate": "Transfer primljen i zaliha ažurirana.",
+      "successDraft": "Nacrt spremljen."
+    },
+    "delete": {
+      "confirm": "Obriši",
+      "success": "Transfer obrisan."
+    },
+    "validation": {
+      "sameLocation": "Izvor i odredište moraju biti različiti.",
+      "itemsRequired": "Dodajte proizvode.",
+      "quantityExceedsStock": "Premašuje dostupnu zalihu."
+    },
+    "errors": {
+      "loadFailed": "Učitavanje nije uspjelo.",
+      "createFailed": "Kreiranje nije uspjelo.",
+      "sendFailed": "Slanje nije uspjelo.",
+      "receiveFailed": "Primanje nije uspjelo.",
+      "cancelFailed": "Otkazivanje nije uspjelo.",
+      "deleteFailed": "Brisanje nije uspjelo.",
+      "notFound": "Nije pronađeno.",
+      "validationFailed": "Provjerite unesene podatke."
+    }
+  },
+  "stockAdjustment": {
+    "title": "Korekcije zaliha",
+    "description": "Korekcije zaliha zbog oštećenja, isteka, krađe i ručnih ispravaka.",
+    "newAdjustment": "Nova korekcija",
+    "backToList": "Natrag na korekcije",
+    "empty": "Još nema korekcija.",
+    "resultsCount": "{count} korekcija",
+    "stats": {
+      "pendingAdjustments": "Na čekanju",
+      "completedToday": "Završeno danas",
+      "totalValueToday": "Vrijednost danas"
+    },
+    "filters": {
+      "title": "Filteri",
+      "searchPlaceholder": "Pretraži korekcije...",
+      "statusLabel": "Status",
+      "statusAll": "Svi",
+      "statusDraft": "Nacrt",
+      "statusCompleted": "Završeno",
+      "statusCancelled": "Otkazano",
+      "reasonLabel": "Razlog",
+      "reasonAll": "Svi razlozi",
+      "locationLabel": "Skladište",
+      "locationAll": "Sva skladišta",
+      "reset": "Resetiraj"
+    },
+    "table": {
+      "adjustmentNumber": "Broj korekcije",
+      "location": "Skladište",
+      "employee": "Zaposlenik",
+      "reason": "Razlog",
+      "status": "Status",
+      "items": "Stavke",
+      "total": "Ukupno",
+      "createdAt": "Datum",
+      "actions": "Akcije",
+      "view": "Pregled"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "create": {
+      "title": "Nova korekcija",
+      "description": "Zabilježite korekciju zaliha.",
+      "missingLocations": "Prvo dodajte skladište."
+    },
+    "detail": {
+      "title": "Detalji korekcije"
+    },
+    "form": {
+      "sectionHeader": "Detalji korekcije",
+      "sectionProducts": "Proizvodi",
+      "location": "Skladište",
+      "reason": "Razlog",
+      "employee": "Zaposlenik",
+      "notes": "Bilješke",
+      "product": "Proizvod",
+      "searchProduct": "Pretraži ili skeniraj...",
+      "barcodeHint": "Barkod spreman",
+      "quantityChange": "Promjena količine (+/-)",
+      "quantityBefore": "Zaliha prije",
+      "unit": "Jedinica",
+      "lineTotal": "Ukupno po stavci",
+      "grandTotal": "Ukupno",
+      "addProduct": "Dodaj proizvod",
+      "removeRow": "Ukloni",
+      "saveDraft": "Spremi nacrt",
+      "complete": "Završi",
+      "selectPlaceholder": "Odaberi...",
+      "successCreate": "Korekcija završena.",
+      "successDraft": "Nacrt spremljen."
+    },
+    "reasons": {
+      "inventoryDifference": "Razlika inventure",
+      "damage": "Oštećenje",
+      "expired": "Isteklo",
+      "theft": "Krađa",
+      "manualCorrection": "Ručna korekcija",
+      "other": "Ostalo"
+    },
+    "delete": {
+      "confirm": "Obriši",
+      "success": "Korekcija obrisana."
+    },
+    "validation": {
+      "itemsRequired": "Dodajte proizvode.",
+      "quantityRequired": "Unesite promjenu količine."
+    },
+    "errors": {
+      "loadFailed": "Učitavanje nije uspjelo.",
+      "createFailed": "Kreiranje nije uspjelo.",
+      "completeFailed": "Završetak nije uspjelo.",
+      "deleteFailed": "Brisanje nije uspjelo.",
+      "notFound": "Nije pronađeno.",
+      "validationFailed": "Provjerite unesene podatke."
+    }
+  },
+  "inventoryLedger": {
+    "title": "Knjiga inventara",
+    "description": "Potpuna nepromjenjiva povijest svih kretanja zaliha.",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Export završen.",
+    "empty": "Još nema transakcija.",
+    "resultsCount": "{count} transakcija",
+    "filters": {
+      "title": "Filteri",
+      "searchPlaceholder": "Pretraži transakcije...",
+      "typeLabel": "Tip",
+      "typeAll": "Svi tipovi",
+      "typeIn": "Ulaz",
+      "typeOut": "Izlaz",
+      "typeAdjustment": "Korekcija",
+      "referenceTypeLabel": "Izvor",
+      "referenceTypeAll": "Svi izvori",
+      "locationLabel": "Skladište",
+      "locationAll": "Sva skladišta",
+      "dateFrom": "Od",
+      "dateTo": "Do",
+      "reset": "Resetiraj"
+    },
+    "table": {
+      "date": "Datum",
+      "product": "Proizvod",
+      "warehouse": "Skladište",
+      "type": "Tip",
+      "referenceType": "Izvor",
+      "quantityIn": "Ulaz",
+      "quantityOut": "Izlaz",
+      "balanceAfter": "Saldo",
+      "reference": "Referenca",
+      "notes": "Bilješke",
+      "viewReference": "Pogledaj dokument"
+    },
+    "referenceTypes": {
+      "goodsReceipt": "Primka",
+      "goodsIssue": "Izdavanje",
+      "stockCount": "Inventura",
+      "stockTransfer": "Transfer",
+      "stockAdjustment": "Korekcija",
+      "adjustment": "Ručno"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "errors": {
+      "loadFailed": "Učitavanje nije uspjelo.",
+      "exportFailed": "Export nije uspio."
+    }
+  },
+  "purchaseOrder": {
+    "title": "Narudžbenice",
+    "description": "Kreirajte, odobrite, primite i pratite narudžbenice dobavljača.",
+    "newOrder": "Nova narudžbenica",
+    "backToList": "Natrag na narudžbenice",
+    "empty": "Još nema narudžbenica.",
+    "resultsCount": "Pronađeno {count} narudžbi",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Export je spreman.",
+    "create": {
+      "title": "Nova narudžbenica",
+      "description": "Dodajte proizvode i pošaljite dobavljaču ili spremite kao skicu.",
+      "missingDependencies": "Prije kreiranja narudžbenice potrebni su barem jedan dobavljač i skladište."
+    },
+    "stats": {
+      "openOrders": "Otvorene narudžbenice",
+      "waitingDelivery": "Narudžbe na isporuku",
+      "receivedToday": "Primljeno danas",
+      "purchaseValueThisMonth": "Vrijednost nabave ovaj mjesec"
+    },
+    "filters": {
+      "title": "Filteri",
+      "searchPlaceholder": "Pretraži broj narudžbe, referencu, dobavljača...",
+      "statusLabel": "Status",
+      "statusAll": "Svi statusi",
+      "statusDraft": "Skica",
+      "statusSent": "Poslano",
+      "statusPartiallyReceived": "Djelomično primljeno",
+      "statusReceived": "Primljeno",
+      "statusCancelled": "Otkazano",
+      "supplierLabel": "Dobavljač",
+      "supplierAll": "Svi dobavljači",
+      "locationLabel": "Skladište",
+      "locationAll": "Sva skladišta",
+      "dateFrom": "Od datuma",
+      "dateTo": "Do datuma",
+      "reset": "Resetiraj filtere"
+    },
+    "table": {
+      "orderNumber": "Broj narudžbe",
+      "supplier": "Dobavljač",
+      "warehouse": "Skladište",
+      "status": "Status",
+      "total": "Ukupna vrijednost",
+      "createdAt": "Kreirano",
+      "expectedDelivery": "Očekivana isporuka",
+      "actions": "Akcije",
+      "view": "Pregled"
+    },
+    "form": {
+      "sectionHeader": "Podaci narudžbe",
+      "sectionProducts": "Stavke narudžbe",
+      "supplier": "Dobavljač",
+      "warehouse": "Skladište",
+      "expectedDelivery": "Očekivani datum isporuke",
+      "reference": "Referentni broj",
+      "notes": "Napomene",
+      "product": "Proizvod",
+      "searchProduct": "Pretraži po nazivu, SKU ili barkodu",
+      "barcodeHint": "Skenirajte ili upišite barkod",
+      "quantity": "Količina",
+      "unit": "Jedinica",
+      "purchasePrice": "Nabavna cijena",
+      "vatRate": "Porez (%)",
+      "discount": "Popust (%)",
+      "lineTotal": "Ukupno stavka",
+      "subtotal": "Međuzbroj",
+      "vatTotal": "Ukupni porez",
+      "discountTotal": "Ukupni popust",
+      "grandTotal": "Ukupno",
+      "addProduct": "Dodaj proizvod",
+      "removeRow": "Ukloni",
+      "saveDraft": "Spremi skicu",
+      "send": "Pošalji narudžbu",
+      "selectPlaceholder": "Odaberi...",
+      "successCreate": "Narudžbenica poslana.",
+      "successDraft": "Skica spremljena."
+    },
+    "detail": {
+      "description": "Detalji narudžbenice i primanje robe.",
+      "orderNumber": "Broj narudžbe",
+      "supplier": "Dobavljač",
+      "warehouse": "Skladište",
+      "reference": "Referenca",
+      "expectedDelivery": "Očekivana isporuka",
+      "notes": "Napomene",
+      "status": "Status",
+      "products": "Naručeni proizvodi",
+      "quantityOrdered": "Naručeno",
+      "quantityReceived": "Primljeno",
+      "quantityRemaining": "Preostalo",
+      "statusTimeline": "Vremenska linija statusa",
+      "timelineDraft": "Skica kreirana",
+      "timelineSent": "Poslano dobavljaču",
+      "timelinePartial": "Djelomično primljeno",
+      "timelineReceived": "Potpuno primljeno",
+      "timelineCancelled": "Otkazano",
+      "send": "Pošalji dobavljaču",
+      "cancel": "Otkaži narudžbu",
+      "receive": "Primi robu",
+      "delete": "Obriši skicu",
+      "sendSuccess": "Narudžba poslana.",
+      "cancelSuccess": "Narudžba otkazana.",
+      "receiveSuccess": "Roba primljena.",
+      "deleteSuccess": "Narudžba obrisana.",
+      "receiveDialogTitle": "Primi robu",
+      "receiveDialogDescription": "Unesite primljene količine. Djelomično primanje je podržano.",
+      "receiveQuantity": "Količina za primanje",
+      "receiveConfirm": "Potvrdi primku"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "validation": {
+      "itemsRequired": "Dodajte barem jedan proizvod."
+    },
+    "errors": {
+      "loadFailed": "Učitavanje narudžbenica nije uspjelo.",
+      "createFailed": "Kreiranje narudžbenice nije uspjelo.",
+      "sendFailed": "Slanje narudžbe nije uspjelo.",
+      "cancelFailed": "Otkazivanje narudžbe nije uspjelo.",
+      "deleteFailed": "Brisanje narudžbe nije uspjelo.",
+      "receiveFailed": "Primanje robe nije uspjelo.",
+      "exportFailed": "Export nije uspio.",
+      "notFound": "Narudžbenica nije pronađena.",
+      "validationFailed": "Validacija nije uspjela.",
+      "generic": "Došlo je do greške."
+    }
+  },
+  "lowStockAlerts": {
+    "title": "Niska zaliha",
+    "description": "Proizvodi na ili ispod minimalne zalihe koji zahtijevaju pažnju.",
+    "disabledDescription": "Upozorenja niske zalihe su trenutno isključena u postavkama.",
+    "disabledMessage": "Uključite upozorenja niske zalihe u Postavkama za praćenje proizvoda ispod minimuma.",
+    "empty": "Svi proizvodi su iznad minimalne zalihe.",
+    "resultsCount": "Pronađeno {count} upozorenja",
+    "orderNow": "Naruči sada",
+    "orderSuccess": "Skica narudžbenice kreirana.",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF",
+    "exportSuccess": "Izvještaj je spreman.",
+    "stats": {
+      "totalAlerts": "Ukupno upozorenja",
+      "critical": "Nema na zalihi",
+      "low": "Ispod minimuma"
+    },
+    "status": {
+      "healthy": "Na zalihi",
+      "low": "Niska zaliha",
+      "critical": "Nema na zalihi"
+    },
+    "filters": {
+      "searchPlaceholder": "Pretraži proizvod, SKU, barkod...",
+      "locationLabel": "Skladište",
+      "locationAll": "Sva skladišta",
+      "categoryLabel": "Kategorija",
+      "categoryAll": "Sve kategorije",
+      "supplierLabel": "Dobavljač",
+      "supplierAll": "Svi dobavljači",
+      "reset": "Resetiraj filtere"
+    },
+    "table": {
+      "product": "Proizvod",
+      "sku": "SKU",
+      "warehouse": "Skladište",
+      "currentStock": "Trenutna zaliha",
+      "minimumStock": "Minimalna zaliha",
+      "supplier": "Dobavljač",
+      "reorderQty": "Predložena narudžba",
+      "status": "Status",
+      "actions": "Akcije"
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "errors": {
+      "orderFailed": "Kreiranje narudžbenice nije uspjelo.",
+      "exportFailed": "Export nije uspio.",
+      "settingsFailed": "Ažuriranje postavki nije uspjelo."
+    }
+  },
+  "barcode": {
+    "searchProduct": "Pretraži ili skeniraj barkod...",
+    "selectPlaceholder": "Odaberi proizvod",
+    "barcodeHint": "Barkod skener spreman",
+    "cameraScan": "Kamera",
+    "cameraTitle": "Skeniraj barkod",
+    "cameraHint": "Usmjerite kameru prema barkodu. Skeniranje je kontinuirano.",
+    "notFoundTitle": "Proizvod nije pronađen",
+    "notFoundDescription": "Nijedan proizvod ne odgovara ovom barkodu.",
+    "createProduct": "Kreiraj novi proizvod",
+    "scanAgain": "Skeniraj ponovno",
+    "panel": {
+      "title": "Barkod i naljepnice",
+      "format": "Format barkoda",
+      "generate": "Generiraj barkod",
+      "preview": "Pregled",
+      "download": "Preuzmi PNG",
+      "printLabels": "Ispiši naljepnice",
+      "labelSize": "Veličina naljepnice",
+      "a4": "A4 list",
+      "thermal": "Termalna naljepnica",
+      "showName": "Naziv proizvoda",
+      "showSku": "SKU",
+      "showBarcode": "Vrijednost barkoda",
+      "showPrice": "Cijena",
+      "saveBarcode": "Spremi barkod",
+      "saved": "Barkod spremljen.",
+      "error": "Spremanje barkoda nije uspjelo.",
+      "formats": {
+        "EAN13": "EAN-13",
+        "CODE128": "Code 128",
+        "QRCODE": "QR kod"
+      }
+    },
+    "stockCountScan": "Skeniraj proizvod za inventuru"
+  },
+  "auditLog": {
+    "title": "Revizijski dnevnik",
+    "description": "Neizmjenjiva povijest svih inventurnih radnji.",
+    "empty": "Nema zapisa u revizijskom dnevniku.",
+    "timeline": {
+      "title": "Povijest aktivnosti",
+      "empty": "Još nema zabilježenih aktivnosti."
+    },
+    "stats": {
+      "todayActivities": "Današnje aktivnosti",
+      "activeUsers": "Aktivni korisnici danas"
+    },
+    "filters": {
+      "search": "Pretraži entitet, korisnika...",
+      "dateFrom": "Od",
+      "dateTo": "Do",
+      "user": "Korisnik",
+      "module": "Modul",
+      "action": "Radnja",
+      "warehouse": "Skladište",
+      "all": "Svi",
+      "reset": "Resetiraj filtere"
+    },
+    "table": {
+      "date": "Datum i vrijeme",
+      "user": "Korisnik",
+      "module": "Modul",
+      "action": "Radnja",
+      "entity": "Entitet",
+      "ip": "IP",
+      "device": "Uređaj / preglednik"
+    },
+    "export": {
+      "excel": "Export Excel",
+      "csv": "Export CSV",
+      "pdf": "Export PDF",
+      "success": "Export je spreman.",
+      "failed": "Export nije uspio."
+    },
+    "pagination": {
+      "previous": "Prethodna",
+      "next": "Sljedeća",
+      "first": "Prva",
+      "last": "Zadnja",
+      "pageInfo": "Stranica {page} od {totalPages}"
+    },
+    "modules": {
+      "PRODUCT": "Proizvod",
+      "SUPPLIER": "Dobavljač",
+      "GOODS_RECEIPT": "Primka robe",
+      "GOODS_ISSUE": "Izdavanje robe",
+      "STOCK_TRANSFER": "Transfer zaliha",
+      "STOCK_ADJUSTMENT": "Korekcija zaliha",
+      "STOCK_COUNT": "Inventura",
+      "PURCHASE_ORDER": "Narudžbenica",
+      "AUTH": "Autentifikacija"
+    },
+    "actions": {
+      "CREATE": "Kreiranje",
+      "UPDATE": "Ažuriranje",
+      "DELETE": "Brisanje",
+      "RECEIVE": "Primka",
+      "ISSUE": "Izdavanje",
+      "TRANSFER": "Transfer",
+      "ADJUST": "Korekcija",
+      "COUNT": "Inventura",
+      "SEND": "Slanje",
+      "CANCEL": "Otkazivanje",
+      "COMPLETE": "Završetak",
+      "LOGIN": "Prijava",
+      "LOGOUT": "Odjava"
+    },
+    "errors": {
+      "accessDenied": "Nemate pristup revizijskom dnevniku.",
+      "exportFailed": "Export nije uspio.",
+      "noOrganizationTitle": "Potrebna organizacija",
+      "noOrganizationDescription": "Morate pripadati organizaciji za pregled revizijskog dnevnika."
+    }
+  },
+  "aiCopilot": {
+    "title": "AI asistent",
+    "subtitle": "Vaš stručnjak za inventar — proizvodi, zalihe, narudžbe i više.",
+    "fab": "AI asistent",
+    "askPlaceholder": "Pitajte o inventaru…",
+    "askButton": "Pitaj",
+    "thinking": "Analiziram…",
+    "suggestionsTitle": "Prijedlozi",
+    "quickActionsTitle": "Brze akcije",
+    "recommendationsTitle": "Današnje preporuke",
+    "close": "Zatvori",
+    "insightsTitle": "AI uvidi",
+    "askAboutProduct": "Pitaj AI o proizvodu",
+    "generatePo": "Generiraj narudžbenicu",
+    "explainLowStock": "Objasni",
+    "pageHelp": "Pitaj AI",
+    "greeting": {
+      "morning": "Dobro jutro!",
+      "afternoon": "Dobar dan!",
+      "evening": "Dobra večer!"
+    },
+    "empty": {
+      "headline": "Dobrodošli u Invento 👋",
+      "tipImportExcel": "Uvezite Excel datoteku za brzi početak",
+      "tipImportInvoice": "Uvezite račun s AI pomoću prijema robe",
+      "tipCreateManual": "Ručno kreirajte proizvode u Proizvodima",
+      "tipDemoData": "Učitajte demo podatke u Postavkama"
+    },
+    "briefing": {
+      "headline": "Današnje preporuke",
+      "orderProduct": "Naručite {name} — preostalo {stock} {unit} (min {min})",
+      "pendingOrders": "{count} narudžbenica čeka isporuku",
+      "openCounts": "{count} inventura u tijeku",
+      "countOverdue": "Inventura je dospjela",
+      "outOfStock": "{count} proizvod(a) nema na zalihi",
+      "noCritical": "Nema kritičnih problema"
+    },
+    "insights": {
+      "runoutSoon": "{name} će vjerojatno ponestati za ~{days} dana",
+      "belowMinimum": "{name} je ispod minimalne zalihe",
+      "inventoryDays": "Imate dovoljno inventara za približno {days} dana",
+      "purchasingTrend": "Nabava je {direction} {percent}% ovog mjeseca",
+      "increased": "porasla",
+      "decreased": "pala",
+      "receivedToday": "Danas primljeno robe u vrijednosti €{value}"
+    },
+    "quickActions": {
+      "generate-po": "Generiraj narudžbenicu",
+      "create-receipt": "Kreiraj prijem robe",
+      "find-product": "Pronađi proizvod",
+      "open-suppliers": "Otvori dobavljače",
+      "show-inventory": "Prikaži inventar",
+      "open-stock-count": "Otvori inventuru",
+      "show-audit-log": "Prikaži revizijski dnevnik",
+      "find-expensive": "Pronađi skupe proizvode",
+      "find-dead-stock": "Pronađi mrtvu zalihu",
+      "show-low-stock": "Prikaži nisku zalihu"
+    },
+    "suggestions": {
+      "orderToday": "Što bih danas trebao naručiti?",
+      "runningLow": "Koji proizvodi imaju nisku zalihu?",
+      "unusualMovement": "Prikaži neobično kretanje zaliha",
+      "moneyTied": "Gdje je najviše novca u inventaru?",
+      "summarizeToday": "Sažmi današnju aktivnost",
+      "findNoBarcode": "Koji proizvodi nemaju barkod?",
+      "deadStock": "Pronađi mrtvu zalihu",
+      "expensiveProducts": "Pronađi skupe proizvode",
+      "increaseMinimum": "Trebam li povećati minimalnu zalihu?",
+      "consumptionRate": "Koliko brzo se troši ovaj proizvod?",
+      "mainSupplier": "Koji dobavljač ga najčešće nudi?",
+      "keepItem": "Trebam li zadržati ovaj artikl?",
+      "topSuppliers": "Tko su moji glavni dobavljači?",
+      "recentReceipts": "Prikaži nedavne prijeme robe",
+      "supplierHistory": "Sažmi povijest dobavljača",
+      "howReceiptWorks": "Kako funkcionira prijem robe?",
+      "importHelp": "Kako uvesti račun?",
+      "receiptSummary": "Sažmi ovaj prijem",
+      "generatePo": "Generiraj narudžbenicu",
+      "poVsReceipt": "Koja je razlika između narudžbenice i prijema?",
+      "orderStatus": "Objasni status ove narudžbe",
+      "issueHelp": "Kako funkcionira izdavanje robe?",
+      "transferHelp": "Kako prenijeti inventar?",
+      "adjustmentHelp": "Kako funkcioniraju korekcije zaliha?",
+      "stockCountHelp": "Objasni inventuru",
+      "explainDifferences": "Objasni razlike u inventuri",
+      "explainAll": "Objasni zašto su proizvodi na niskoj zalihi",
+      "demoDataHelp": "Kako učitati demo podatke?"
+    },
+    "po": {
+      "reasonConsumption": "Prosječna potrošnja je {rate}/dan",
+      "reasonBelowMin": "Ispod minimalne zalihe"
+    },
+    "responses": {
+      "orderTodayTitle": "Predložene narudžbe za danas",
+      "noLowStock": "Svi proizvodi su iznad minimalne zalihe.",
+      "poLine": "Trenutno: {current} · Min: {minimum} · Predloženo: {suggested} {unit}",
+      "lowStockTitle": "Proizvodi s niskom zalihom",
+      "stockLine": "Trenutno: {current} · Min: {minimum} {unit}",
+      "belowMinimumReason": "Ispod minimalne zalihe",
+      "movementTitle": "Neobično kretanje zaliha (zadnjih 7 dana)",
+      "movementLine": "{name}: {qty} ({type})",
+      "noMovement": "Nema značajnog kretanja.",
+      "moneyTitle": "Najveća vrijednost inventara (ukupno €{total})",
+      "todayTitle": "Današnja aktivnost",
+      "todayReceived": "Primljeno robe: {count}",
+      "todayIssued": "Izdano robe: {count}",
+      "todayTransfers": "Transferi: {count}",
+      "todayLowStock": "Upozorenja niske zalihe: {count}",
+      "deadStockTitle": "Kandidati za mrtvu zalihu",
+      "noRecentUsage": "Nema nedavne potrošnje u 30 dana",
+      "noDeadStock": "Nema mrtve zalihe.",
+      "expensiveTitle": "Najskuplji proizvodi",
+      "noBarcodeTitle": "Proizvodi bez barkoda",
+      "noBarcodeCount": "{count} proizvod(a) nema barkod",
+      "genericHelp": "Odaberite prijedlog ili koristite brze akcije u nastavku.",
+      "productNotFound": "Proizvod nije pronađen.",
+      "countNotFound": "Inventura nije pronađena."
+    },
+    "help": {
+      "receiptTitle": "Prijem robe",
+      "receipt1": "Evidentirajte dolaznu robu od dobavljača s podacima računa.",
+      "receipt2": "Svaka stavka ažurira zalihu i nabavnu cijenu.",
+      "receipt3": "Uvezite Excel račune ili unesite ručno.",
+      "countTitle": "Inventura",
+      "count1": "Usporedite očekivane i prebrojane količine po proizvodu.",
+      "count2": "Razlike stvaraju korekcijske transakcije.",
+      "count3": "Dovršite inventuru za ažuriranje zaliha.",
+      "poVsReceiptTitle": "Narudžbenica vs prijem robe",
+      "poVsReceipt1": "Narudžbenica: planirate što kupiti od dobavljača.",
+      "poVsReceipt2": "Prijem robe: evidentirate što je stvarno stiglo.",
+      "transferTitle": "Transferi zaliha",
+      "transfer1": "Premjestite zalihe između skladišta ili lokacija.",
+      "transfer2": "Obje lokacije se ažuriraju u jednoj transakciji."
+    },
+    "product": {
+      "increaseMinYes": "Da — preostalo je ~{days} dana zalihe pri trenutnoj potrošnji.",
+      "increaseMinNo": "Minimalna zalihu izgleda dovoljno za trenutnu potrošnju.",
+      "consumption": "Prosječna potrošnja: {rate} {unit}/dan",
+      "noConsumption": "Nema zabilježene nedavne potrošnje.",
+      "supplier": "Primarni dobavljač: {name}",
+      "noSupplier": "Nema dodijeljenog dobavljača.",
+      "keepYes": "Zadržite artikl — aktivna potrošnja ili ispod minimuma.",
+      "keepReview": "Razmislite o pregledu — malo kretanja i iznad minimuma.",
+      "summary": "Zaliha: {stock} {unit} · Min: {min} · Kategorija: {category}"
+    },
+    "count": {
+      "explainTitle": "Objašnjenje razlika inventure",
+      "noVariance": "Nema razlika — inventura odgovara očekivanoj zalihi.",
+      "varianceLine": "Očekivano: {expected} · Prebrojano: {counted} · Razlika: {diff} {unit}",
+      "possibleReasons": "Mogući razlozi navedeni u nastavku",
+      "reason1": "Nedavna potrošnja u kuhinji",
+      "reason2": "Otpad ili kvar",
+      "reason3": "Nezabilježeno izdavanje",
+      "reason4": "Pogreška pri ručnom brojanju"
+    },
+    "import": {
+      "headline": "Sažetak uvoza",
+      "products": "Uvezeno {count} proizvoda",
+      "newProducts": "Kreirano {count} novih proizvoda",
+      "priceUp": "{count} povećanje cijena",
+      "priceDown": "{count} smanjenje cijena",
+      "success": "Inventar uspješno ažuriran"
+    },
+    "errors": {
+      "loadFailed": "AI asistent se nije mogao učitati.",
+      "askFailed": "Pitanje nije moglo biti obrađeno."
+    }
+  },
+  "businessProfile": {
+    "types": {
+      "RESTAURANT": "Restoran",
+      "HOTEL": "Hotel",
+      "CAFE": "Kafić",
+      "BAR": "Bar",
+      "WAREHOUSE": "Skladište",
+      "RETAIL": "Maloprodaja"
+    },
+    "departments": {
+      "RESTAURANT": {
+        "KITCHEN": "Kuhinja",
+        "BAR": "Bar",
+        "RESTAURANT": "Čišćenje",
+        "HOUSEKEEPING": "Management",
+        "MAINTENANCE": "Održavanje"
+      },
+      "HOTEL": {
+        "KITCHEN": "Kuhinja",
+        "HOUSEKEEPING": "Housekeeping",
+        "SPA": "Spa",
+        "MAINTENANCE": "Održavanje"
+      },
+      "CAFE": {
+        "KITCHEN": "Kuhinja",
+        "BAR": "Bar",
+        "RESTAURANT": "Skladište"
+      },
+      "BAR": {
+        "BAR": "Bar",
+        "KITCHEN": "Kuhinja",
+        "RESTAURANT": "Skladište"
+      },
+      "WAREHOUSE": {
+        "KITCHEN": "Prijem",
+        "RESTAURANT": "Otprema",
+        "BAR": "Transfer"
+      },
+      "RETAIL": {
+        "KITCHEN": "Trgovina",
+        "RESTAURANT": "Pozadinsko skladište",
+        "BAR": "Inventar"
+      }
+    }
+  }
+}
